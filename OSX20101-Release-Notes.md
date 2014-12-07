@@ -1,0 +1,14 @@
+# Release notes for the OS X release 2010.1
+
+*see also:* 
+
+# New Features
+
+  - (none)
+
+# Bug Fixes
+
+  - recompiled Einstein to run on OS X Snow Leopard
+  - removed PPC build
+  - removed X11 dependency for Cocoa application
+  - removed portaudio dependency for Cocoa application

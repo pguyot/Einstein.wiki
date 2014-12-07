@@ -1,6 +1,6 @@
-#summary Physical RAM Map
+# Physical RAM Map
 
-see also: see also: [MemoryMap Memory Map]
+see also: see also: [[Memory Map|Memory Map]]
 
 The RAM will be mapped to various places in virtual memory using the MMU lookup table.
 

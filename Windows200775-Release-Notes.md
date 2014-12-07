@@ -1,0 +1,12 @@
+# Release notes for the MS-Windows release 2007.7.5
+
+*see also:* Windows200774ReleaseNotes Windows200776ReleaseNotes
+
+# New Features
+
+  - added performance tools (SVN only)
+  - added first careful steps of "Albert OS", a rewrite of emulated functions with native "C" and "C++" (see SVN for details)
+
+# Bug Fixes
+
+  - adjusted real time clock

@@ -1,13 +1,15 @@
-#summary PCMCIA Memory Map
+# PCMCIA Memory Map
 
-see also: [MemoryMap Newton OS 2.1 Physical Memory Map]
+see also: [[Memory Map|Newton OS 2.1 Physical Memory Map]]
 
 PCMCIA Port 0 starts at `30000000`, Port 1 starts at `40000000`. 
 
-|| `x0000000` || PCMCIA Attributes ||
-|| `x4000000` || PCMCIA I/O Space ||
-|| `x8000000` || PCMCIA Memory Space ||
-|| `xc000000` || PCMCIA Control ||
+<table>
+  <tr><td>`x0000000`</td><td>PCMCIA Attributes</td></tr>
+  <tr><td>`x4000000`</td><td>PCMCIA I/O Space</td></tr>
+  <tr><td>`x8000000`</td><td>PCMCIA Memory Space</td></tr>
+  <tr><td>`xc000000`</td><td>PCMCIA Control</td></tr>
+</table>
 
 Control Register Map:
 || `xc000000` || Register 0000 ||

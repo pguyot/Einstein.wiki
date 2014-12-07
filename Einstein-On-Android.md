@@ -1,5 +1,4 @@
-#summary Einstein on Android Devices
-#labels Featured
+# Einstein on Android Devices
 
 NewtonOS is now running on any Android 2.2 device and up. I recommend a CPU with at least 1GHz. More is better. This release is still in Beta, but I am very positive that this will be the first version of Einstein running on a PDA that has the potential to replace the MessagePad.
 
@@ -19,10 +18,10 @@ Make sure that your version of Einstein has a menu item (Android menu button) th
 
 Now install the following packages on-by-on by dropping them into "/Download/Einstein" and selecting "Install" from the Android menu:
 
-  * inetenbl.pkg (www.unna.org)
-  * newtdev.pkg (www.unna.org)to be continued)
-  * enetsup.pkg (www.unna.org)
-  * inetstup.pkg (www.unna.org)
-  * NE2K.pkg (part of Einstein)
+  - inetenbl.pkg (www.unna.org)
+  - newtdev.pkg (www.unna.org)to be continued)
+  - enetsup.pkg (www.unna.org)
+  - inetstup.pkg (www.unna.org)
+  - NE2K.pkg (part of Einstein)
 
 (to be continued)

@@ -1,6 +1,6 @@
-#summary Physical RAM Map
+# Physical RAM Map
 
-see also: [MemoryMap Memory Map]
+see also: [[Memory Map|Memory Map]]
 
 This is not very detailed and not very much sorted at all. Please update.
 

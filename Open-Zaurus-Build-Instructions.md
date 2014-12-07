@@ -1,15 +1,15 @@
-#summary Specific build instructions for OpenZaurus
+# Specific build instructions for OpenZaurus
 
-= Building Einstein for OpenZaurus on MacOS X =
+# Building Einstein for OpenZaurus on MacOS X
 
-To build OpenZaurus binaries, you need a cross compiler. The current binaries have been built with cross-gcc created with [http://kegel.com/crosstool/ crosstools], and the Jamfile is configured for those compilers.
+To build OpenZaurus binaries, you need a cross compiler. The current binaries have been built with cross-gcc created with [crosstools](http://kegel.com/crosstool/), and the Jamfile is configured for those compilers.
 
-== Creating a crosstool environment on MacOS X ==
+## Creating a crosstool environment on MacOS X
 
-  # Get [http://kegel.com/crosstool/ crosstool] 0.43
-  # Install [http://www.macports.org/ MacPorts]
-  # Inside crosstool directory, execute the following script, as root:
-{{{
+  1. Get [crosstool](http://kegel.com/crosstool/) 0.43
+  1. Install [MacPorts](http://www.macports.org/)
+  1. Inside crosstool directory, execute the following script, as root:
+```
 # allow to fetch files from the online-repositories
 
 [ -r /opt/local/bin/wget ] || /opt/local/bin/port install wget || exit 1
@@ -26,30 +26,30 @@ mkdir -p gnutools
 echo awk is: $(which awk)
 echo sed is: $(which sed)
 echo make is: $(which make)
-}}}
-  # Put the following script into the crosstool directory (call it start-crosstool.sh).
-{{{
+```
+  1. Put the following script into the crosstool directory (call it start-crosstool.sh).
+```
 #!/bin/sh
 
 export SHELL=bash
 export PATH=`pwd`/gnutools/:${PATH}
 screen -S crosstool bash -i
-}}}
-  # Run the above script.
+```
+  1. Run the above script.
 
-== Building compilers for the OpenZaurus ==
+## Building compilers for the OpenZaurus
 
 Linux kernel earlier than 2.6.11.3 does not compile with gcc 4, while Intel Macs only come with gcc4. For that reason, we need to compile with linux headers 2.6.11.3, with gcc3 or patch the linux headers. I suggest compiling with linux headers 2.6.11.3 as follows:
-  # Create a zaurus.dat file based on gcc-3.4.1-glibc-2.3.3.dat:
-{{{
+  1. Create a zaurus.dat file based on gcc-3.4.1-glibc-2.3.3.dat:
+```
 BINUTILS_DIR=binutils-2.15
 GCC_DIR=gcc-3.4.1
 GLIBC_DIR=glibc-2.3.3
 LINUX_DIR=linux-2.6.11.3
 GLIBCTHREADS_FILENAME=glibc-linuxthreads-2.3.3
-}}}
-  # Create a zaurus.sh script as follows:
-{{{
+```
+  1. Create a zaurus.sh script as follows:
+```
 #!/bin/sh
 # This script has one line for each known working toolchain
 # for this architecture.  Uncomment the one you want.
@@ -70,15 +70,15 @@ mkdir -p $RESULT_TOP
 eval `cat arm-softfloat.dat zaurus.dat` sh all.sh --notest
 
 echo Done.
-}}}
-  # Run the above script (inside the crosstool environment).
+```
+  1. Run the above script (inside the crosstool environment).
 
-== Building Einstein ==
+## Building Einstein
 
-  * Using these cross compilers and Jam, build K and Einstein for OpenZaurus with
-{{{
+  - Using these cross compilers and Jam, build K and Einstein for OpenZaurus with
+```
 jam -starget=arm-linux -sjittarget=GENERIC
-}}}
-  * Cf the BuildInstructions.
+```
+  - Cf the BuildInstructions.
 
 The default JIT Target (ARMLE) doesn't work yet. This is why you need to specify the jittarget on the command line.
