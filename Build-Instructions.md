@@ -2,27 +2,25 @@
 
 ## General remarks
 
-Einstein relies on a framework called "K" which is included in the SVN repository. It is built using Xcode or [Perforce Jam](http://www.perforce.com/jam/jam.html).
+Einstein relies on a framework called "K" which is included in the repository. It is built using Xcode or [Perforce Jam](http://www.perforce.com/jam/jam.html).
 
 For now, the Einstein ROM Extension (REX) can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev) and running in Mac OS 9 or Classic on Mac OS X.
 
-For your convenience, a binary of the Einstein REX is available under the {{{*Data*/}}} directory.
+For your convenience, a binary of the Einstein REX is available under the `Data` directory.
 
 Please see KnownIssues for some issues you may encounter while running Einstein.
 
-## Building on MacOS X, for MacOS X, using Xcode 3 or 4
+## Building on MacOS X, for MacOS X, using Xcode
 
   1. Get the latest Xcode from Apple and install it.
-  1. Open Einstein.xcodeproj, located in {{{*Build*/Xcode3}}} (or Xcode4)
+  1. Open Einstein.xcodeproj, located in `Build/Xcode6` 
   1. Choose "Einstein" as your Active Target.
   1. Build!
 
-NOTE: Einstein is currently not 64-bit clean.  Build the 32-bit configuration instead.
-
-## Building on MacOS X, for iOS 3.2 and up, using Xcode 3
+## Building on MacOS X, for iOS, using Xcode
 
   1. Get the latest Xcode with iOS SDK from Apple and install it.
-  1. Open Einstein.xcodeproj, located in {{{*Build*/Xcode3}}}
+  1. Open Einstein.xcodeproj, located in `Build/Xcode6`
   1. Choose "iOSEinstein" as your Active Target.
   1. From the same menu, choose whether you are building for Simulator or Device (actual hardware).
   1. From the same menu, choose either iPad or iPhone as a target. (for example: iPhone Simulator 4.2)
@@ -36,7 +34,7 @@ Einstein requires an 8 MB Newton ROM dump image (8,388,608 bytes exactly) to run
 
 Development efforts are currently concentrated on the 717006 ROM, which corresponds to Apple's last official release of Newton OS -- version 2.1.
 
-For iOS builds, it must be named {{{717006.rom}}} and in the application's Documents folder at runtime.
+For iOS builds, it must be named `717006.rom` and in the application's Documents folder at runtime.
 
 For the iOS simulator, the path to this file will be something like: /(Home)/Library/Application Support/iPhone Simulator/(SDK Version)/Applications/(Einstein UUID)/Documents/717006.rom
 
