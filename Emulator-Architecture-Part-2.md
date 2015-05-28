@@ -44,7 +44,7 @@ The class of the JIT object is determined at compile time, because there were ex
 
 When the JIT's Run() method is called, the first stop is GetJITUnitForPC() with the current PC (which is actually 4 bytes ahead of the instruction to be executed -- I believe this is an ARM quirk).
 
-GetJITUnitForPC() consults TJITCache<TJITGenericPage>.GetPage() with the current virtual address to see if the page has already been cached. (Cache pages are 1 KB in size.)  The cache has been preloaded with the first part of ROM (see below), so the first ROM instruction at 0x00000000 is a cache hit.  If the cache does not have the page, a PrefetchAbort is triggered on the virtual CPU.
+GetJITUnitForPC() consults TJITCache<TJITGenericPage>.GetPage() with the current virtual address to see if a translation for this page has already been cached. (Cache pages are 1 KB in size.)  The cache has been preloaded with the first part of ROM (see below), so the first ROM instruction at 0x00000000 is a cache hit.  If the cache does not have the page, a PrefetchAbort is triggered on the virtual CPU.
 
 At each address of each page there exists a JITUnit (or possibly a chain of several JIT units).  JITUnit is a C union which can be read as a pointer, a value, or a JITFuncPtr (a pointer to a native code implementation of the ARM code at that address).
 
