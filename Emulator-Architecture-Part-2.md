@@ -66,7 +66,7 @@ During TJITCache's construction, the VMap is initialized by iterating through me
 
 JIT page translation occurs in TJITGenericPage::Init().  This function begins at the starting address of the page, and translates all the instructions it contains into JITUnit chains.  Assuming a 1 KB page full of instructions, there will be 256 instructions translated into 256 JITUnit chains, as all ARM instructions are 32-bit.
 
-Translation of each individual instruction occurs in TJITGenericPage::Translate().  The translation process evaluates the ARM instructions and creates a list of one or more JITUnits that each contain a function pointer to host-native code.
+Translation of each individual instruction occurs in TJITGenericPage::Translate().  The translation process evaluates the ARM instructions and creates a chain of one or more JITUnits that can each contain a function pointer to host-native code, or a 32-bit value.
 
 For example, the first instruction in the ROM is an unconditional branch.  This is decoded into a chain of two JITUnits that look like this:
 
