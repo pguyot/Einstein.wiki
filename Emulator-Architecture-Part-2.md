@@ -16,9 +16,9 @@ The last thing startEmulator does before returning is schedule an executeCommand
 
 By the time the run command comes in, the following threads exist and are in a waiting state:
 
-TNetworkManager::Run()
-TInterruptManager::Run()
-TMonitor::Run()  (actually TMacMonitor subclass on OS X)
+- TNetworkManager::Run()
+- TInterruptManager::Run()
+- TMonitor::Run()  (actually TMacMonitor subclass on OS X)
 
 ## TNetworkManager::Run()
 
