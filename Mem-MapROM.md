@@ -9,6 +9,6 @@ An optional ROM extension can be placed at 8MB. Einstein uses this REx to replac
 <table>
 <tr><td>0x00000000 to 0x007fffff</td><td></td></tr>
 <tr><td>0x00000000<br>8MB<br>0x0071FC48</td><td>NewtonOS [[Mem MapROMOS]]</td></tr>
-<tr><td>0x0071FC4C<br>900kB<br>0x7FB810</td><td>ROM Extension (REx)</td></tr>
+<tr><td>0x0071FC4C<br>900 KB<br>0x7FB810</td><td>ROM Extension (REx)</td></tr>
 <tr><td>0x007FB814<br>4MB<br>0x007FFFFF</td><td>(empty)</td></tr>
 </table>
