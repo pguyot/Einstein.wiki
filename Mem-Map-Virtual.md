@@ -63,9 +63,9 @@ see also: [[Memory Map]]
   <tr><td>...</td><td></td></tr>
   <tr><td>0x60000000</td><td>This area seems to be mapping Flash content into RAM (packages, large binaries, etc.)</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0x9c000000<br>0x9fffffff</td><td>maps to PCMCIA Control 0 at 0x3C000000, rw/rw, Domain 1</td></tr>
+  <tr><td>0x9C000000<br>0x9FFFFFFF</td><td>maps to PCMCIA Control 0 at 0x3C000000, rw/rw, Domain 1</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0xac000000<br>0xAFFFFFFF</td><td>maps to PCMCIA Control 1 at 0x4C000000, rw/rw, Domain 1</td></tr>
+  <tr><td>0xAC000000<br>0xAFFFFFFF</td><td>maps to PCMCIA Control 1 at 0x4C000000, rw/rw, Domain 1</td></tr>
 </table>
 
 End of MMU table. A physical device would have additional mappings for the virtual Screen Memory at 0xE0000000 and maybe others. If a ROM patch was applied, many entries in this table would be quite different.
