@@ -1,6 +1,6 @@
 # Newton OS 2.1 Physical Memory Map
 
-see also: [[Mem Map Virtual|Virtual Memory Map]]
+see also: [[Mem Map Virtual]]
 
 
 <table>
