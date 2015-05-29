@@ -1,4 +1,4 @@
-## An overview of the Message Pad and Newton OS architecture.
+## An overview of the MessagePad and Newton OS architecture.
 
 see also: [[Memory Map]]
 
