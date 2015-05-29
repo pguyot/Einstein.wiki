@@ -1,4 +1,4 @@
-(My notes taken while reading the source. -- stevenf)
+(My personal notes written while reading the source. -- @panicsteve)
 
 ## Startup on OS X 
 
