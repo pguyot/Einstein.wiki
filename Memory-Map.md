@@ -4,7 +4,7 @@ see also: [[Mem Map Virtual]]
 
 
 <table>
-  <tr><td>0x00000000<br>8MB<br>0x007FFFFF</td><td>[OS ROM](MemMapROM)</td></tr>
+  <tr><td>0x00000000<br>8MB<br>0x007FFFFF</td><td>[MemMapROM]</td></tr>
   <tr><td>0x00800000<br>8MB<br>0x00FFFFFF</td><td>(Einstein ROM Extension)</td></tr>
   <tr><td>...</td></tr>
   <tr><td>0x02000000<br>4MB<br>0x023FFFFF</td><td>[[Mem Map Flash|1st Flash Memory Bank]]</td></tr>
