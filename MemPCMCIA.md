@@ -2,7 +2,9 @@
 
 see also: [[Memory Map]]
 
-PCMCIA Port 0 starts at 0x30000000, Port 1 starts at 0x40000000. 
+PCMCIA Port 0 starts at 0x30000000
+
+Port 1 starts at 0x40000000. 
 
 <table>
   <tr><td>+0x00000000</td><td>PCMCIA Attributes</td></tr>
