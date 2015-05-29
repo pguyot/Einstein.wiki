@@ -9,7 +9,7 @@ Einstein has a built-in monitor that allows you to:
   - set breakpoints
   - and more!
 
-Currently the monitor is available in command-line and Mac OS X builds of Einstein.  In the Mac OS X version, it can be accessed by choosing Window > Monitor.
+Currently the monitor is available in command-line and OS X builds of Einstein.  In the OS X version, it can be accessed by choosing Window > Monitor.
 
 ## Commands
 
