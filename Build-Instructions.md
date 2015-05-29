@@ -30,7 +30,7 @@ Please see [[Known Issues]] for some issues you may encounter while running Eins
 
 ## About the ROM
 
-Einstein requires an 8 MB Newton ROM dump image (8,388,608 bytes exactly) to run.  Please see DumpingTheRom for more information about extracting the ROM image from your owned Newton device.
+Einstein requires an 8 MB Newton ROM dump image (8,388,608 bytes exactly) to run.  Please see [[Dumping The Rom]] for more information about extracting the ROM image from your owned Newton device.
 
 Development efforts are currently concentrated on the 717006 ROM, which corresponds to Apple's last official release of Newton OS -- version 2.1.
 
