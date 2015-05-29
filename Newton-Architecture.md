@@ -1,14 +1,14 @@
 # An overview of the Mssage Pad and Newton OS architecture.
 
-see also: MemoryMap
+see also: [[Memory Map]]
 
 # Introduction
 
-This page will explain a little bit about the Newton OS internals and why it cooperates so greatly with the Message Pad hardware.
+This page will explain a little bit about the Newton OS internals and why it cooperates so greatly with the MessagePad hardware.
 
 ## History
 
-When the software engineers at Apple wrote Newton OS, they knew little about the hardware they were developing for. Worse yet, the hardware department changed the CPU and many other essential aspects of the hardware in mid-stream. Luckily, those software engineers were prepared and wrote Newton OS  in C++ which can be translated for any CPU, based around a bunch of drivers that can adapt to many hardware configurations.
+When the software engineers at Apple wrote Newton OS, they knew little about the hardware they were developing for. Worse yet, the hardware department changed the CPU and many other essential aspects of the hardware in mid-stream. Luckily, those software engineers were prepared and wrote Newton OS in C++ which can be translated for any CPU, based around a bunch of drivers that can adapt to many hardware configurations.
 
 ## Components
 
@@ -36,4 +36,4 @@ Apple was planning to (and did) license the ROM out to other vendors. If those v
 
 By writing a REx with simple function stubs, it was possible to write a virtual machine interface without understanding or reverse engineering any of the peripherals. Well, at least in theory. It was still necessary to understand DMA access, interrupts, timers, etc. etc. . STill, writing a driver for the host audio system for example requires no knowledge at any of the audio hardware in the Message Pad.
 
-More details on this can be found in EmulatorArchitecture.
+More details on this can be found in [[Emulator Architecture]].
