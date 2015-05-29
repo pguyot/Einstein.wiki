@@ -44,9 +44,9 @@ For OS X, the ROM file can be selected at runtime.
 
 An MD5 checksum of a known working ROM dump is 70dc5f5f3102e44f15dc93f356b98add.
 
-## Building on Unix (including MacOS X) and Cygwin, as a native build, using Jam
+## Building on Unix (including OS X) and Cygwin, as a native build, using Jam
 
-  1. Install Jam 2.5. Not btjam, not ftjam, regular jam. You can get it from MacPorts on MacOS X. On Ubuntu, the debian package jam is fine. You can also compile it from source: ftp://ftp.perforce.com/pub/jam/jam-2.5.zip
+  1. Install Jam 2.5. Not btjam, not ftjam, regular jam. You can get it from MacPorts on OS X. On Ubuntu, the debian package jam is fine. You can also compile it from source: ftp://ftp.perforce.com/pub/jam/jam-2.5.zip
   1. Make sure you have `libstdc++-devel` installed as well.
   1. K is part of the repository. You may have to update Makefiles. Unfortunately it vanished from SourceForge
   1. Compile K with Jam with `cd <path_to_K>/_Build_/Jam/ && jam`
@@ -59,11 +59,11 @@ An MD5 checksum of a known working ROM dump is 70dc5f5f3102e44f15dc93f356b98add.
 
 If you got libffi with MacPorts as suggested, you don't need to specify its path on the command line. You will very probably need to edit the Jamfile to cope with your target. 
 
-## On Unix (including MacOS X), as cross build, using Jam
+## On Unix (including OS X), as cross build, using Jam
 
 The general method is the following:
 
-  1. Install Jam 2.5. Not btjam, not ftjam, regular jam. You can get it from MacPorts on MacOS X. On Ubuntu, the debian package jam is fine. You can also compile it from source: ftp://ftp.perforce.com/pub/jam/jam-2.5.zip
+  1. Install Jam 2.5. Not btjam, not ftjam, regular jam. You can get it from MacPorts on OS X. On Ubuntu, the debian package jam is fine. You can also compile it from source: ftp://ftp.perforce.com/pub/jam/jam-2.5.zip
   1. Get K (preferably from CVS) at http://sourceforge.net/projects/KLibs/
   1. Edit K's Jamfile so it will work with your setup.
   1. Compile K with Jam with {{{cd <path_to_K>/*Build*/Jam/ && jam -starget=<cross_target>}}}
