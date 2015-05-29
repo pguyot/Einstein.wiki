@@ -12,11 +12,14 @@ PCMCIA Port 0 starts at `30000000`, Port 1 starts at `40000000`.
 </table>
 
 Control Register Map:
-|| `xc000000` || Register 0000 ||
-|| `xc000400` || Interrupt Control Register ||
-|| `xc001c00` || PCMCI Pin I/O ||
-|| || `0001` BVD1, -STSCHG, -PDIAG ||
-|| || `0002` BVD2, -SPKR, -DASP ||
-|| || ... ||
-|| ... || ||
-|| `xc004400` || Register 4400 ||
+
+<table>
+  <tr><td>`xc000000`</td><td></td><td>Register 0000</td></tr>
+  <tr><td>`xc000400`</td><td></td><td>Interrupt Control Register</td></tr>
+  <tr><td>`xc001c00`</td><td></td><td> PCMCI Pin I/O</td></tr>
+  <tr><td></td><td>`0001` BVD1, -STSCHG, -PDIAG</td><td></td></tr>
+  <tr><td></td><td>`0002` BVD2, -SPKR, -DASP</td><td></td></tr>
+  <tr><td></td><td>...</td><td></td></tr>
+  <tr><td></td><td>...</td><td></td></tr>
+  <tr><td>`xc004400`</td><td></td><td>Register 4400</td></tr>
+</table>
