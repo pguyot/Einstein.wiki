@@ -2,7 +2,7 @@
 
 ## General remarks
 
-Einstein relies on a framework called "K" which is included in the repository. It is built using Xcode or [Perforce Jam](http://www.perforce.com/jam/jam.html).
+Einstein is built for OS X and iOS using Xcode or for Unix and Cygwin using [Perforce Jam](http://www.perforce.com/jam/jam.html).
 
 For now, the Einstein ROM Extension (REX) can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev) and running in Mac OS 9 or Classic on Mac OS X.
 
