@@ -1,8 +1,8 @@
-# An overview of the Mssage Pad and Newton OS architecture.
+## An overview of the Message Pad and Newton OS architecture.
 
 see also: [[Memory Map]]
 
-# Introduction
+## Introduction
 
 This page will explain a little bit about the Newton OS internals and why it cooperates so greatly with the MessagePad hardware.
 
