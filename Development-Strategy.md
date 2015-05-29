@@ -1,6 +1,4 @@
-# Development Strategy
-
-# Introduction
+## Introduction
 
 This is a list of steps that can be taken to improve emulation speed, targeting a mostly native implementation of NewtonOS for a wide range of hosts.
 
