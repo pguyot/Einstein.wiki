@@ -4,9 +4,9 @@
 
 Einstein is built for OS X and iOS using Xcode or for Unix and Cygwin using [Perforce Jam](http://www.perforce.com/jam/jam.html).
 
-For now, the Einstein ROM Extension (REX) can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev) and running in Mac OS 9 or Classic on Mac OS X.
+For now, the Einstein ROM Extension (REx) can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev) and running in Mac OS 9 or Classic on OS X.
 
-For your convenience, a binary of the Einstein REX is available under the `_Data_` directory.  (Note: The REX is not the ROM. We cannot distribute the ROM. Please read "About the ROM" below.)
+For your convenience, a binary of the Einstein REx is available under the `_Data_` directory.  (Note: The REx is not the ROM. We cannot distribute the ROM. Please read "About the ROM" below.)
 
 Please see [[Known Issues]] for some issues you may encounter while running Einstein.
 
@@ -38,22 +38,22 @@ For iOS builds, it must be named `717006.rom` and in the application's Documents
 
 For the iOS simulator, the path to this file will be something like: `/(Home)/Library/Application Support/iPhone Simulator/(SDK Version)/Applications/(Einstein UUID)/Documents/717006.rom`
 
-For running on an iOS device, use iTunes to copy the ROM file to the device as described on the [iOS] page.
+For an iOS device, use iTunes to copy the ROM file to the device as described on the [[iOS]] page.
 
-For running on Mac OS X, the ROM file can be selected at runtime.
+For OS X, the ROM file can be selected at runtime.
 
 An MD5 checksum of a known working ROM dump is 70dc5f5f3102e44f15dc93f356b98add.
 
 ## Building on Unix (including MacOS X) and Cygwin, as a native build, using Jam
 
   1. Install Jam 2.5. Not btjam, not ftjam, regular jam. You can get it from MacPorts on MacOS X. On Ubuntu, the debian package jam is fine. You can also compile it from source: ftp://ftp.perforce.com/pub/jam/jam-2.5.zip
-  1. Make sure you have {{{libstdc++-devel}}} installed as well.
+  1. Make sure you have `libstdc++-devel` installed as well.
   1. K is part of the repository. You may have to update Makefiles. Unfortunately it vanished from SourceForge
-  1. Compile K with Jam with {{{cd <path_to_K>/*Build*/Jam/ && jam}}}
-  1. Get libffi. On MacOS X, I suggest getting with MacPorts.  There seem to be pre-built copies for various platforms in the Einstein project in svn too.
-  1. Compile Einstein with Jam with {{{cd <path_to_einstein>/*Build*/Jam/ && jam -sK=<path_to_K>}}} or {{{cd <path_to_einstein>/*Build*/Jam/ && jam -sK=<path_to_K> -sC++FLAGS=-I/path/to/libffi/include -sCCFLAGS=-I/path/to/libffi/include -sLINKFLAGS=-I/path/to/libffi/include}}} if libffi isn't installed in a standard path that the compiler will find.  For example:
+  1. Compile K with Jam with `cd <path_to_K>/_Build_/Jam/ && jam`
+  1. Get libffi. On OS X, I suggest getting with MacPorts.  There seem to be pre-built copies for various platforms in the Einstein project in svn too.
+  1. Compile Einstein with Jam with `cd <path_to_einstein>/_Build_/Jam/ && jam -sK=<path_to_K>` or `cd <path_to_einstein>/*Build*/Jam/ && jam -sK=<path_to_K> -sC++FLAGS=-I/path/to/libffi/include -sCCFLAGS=-I/path/to/libffi/include -sLINKFLAGS=-I/path/to/libffi/include` if libffi isn't installed in a standard path that the compiler will find.  For example:
 
-{{{jam -sjittarget=generic -sC++FLAGS="-I/usr/local/include -I/root/einstein/Einstein/libffi-linux/include/ -L/root/einstein/Einstein/libffi-linux/lib" -sCCFLAGS="-I/usr/local/include -I/root/einstein/Einstein/libffi-linux/include/ -L/root/einstein/Einstein/libffi-linux/lib"  -sK=/root/K/}}}
+`jam -sjittarget=generic -sC++FLAGS="-I/usr/local/include -I/root/einstein/Einstein/libffi-linux/include/ -L/root/einstein/Einstein/libffi-linux/lib" -sCCFLAGS="-I/usr/local/include -I/root/einstein/Einstein/libffi-linux/include/ -L/root/einstein/Einstein/libffi-linux/lib"  -sK=/root/K/`
 
 ### Notes
 
@@ -72,7 +72,7 @@ The general method is the following:
 
 ## How I built cross-binaries
 
-  - OpenZaurus 3.4.5: with crosstool compilers, cf OpenZaurusBuildInstructions.
+  - OpenZaurus 3.4.5: with crosstool compilers, cf [[Open Zaurus Build Instructions]].
   - Nokia 770 OS 2005: with crosstool compilers (built with gcc3 on the Mac).
   - Debian x86: with crosstool compilers.
-  - Nokia 770/800 OS 2006: with Code Sourcery compilers ported with MacPorts, cf NokiaBuildInstructions.
+  - Nokia 770/800 OS 2006: with Code Sourcery compilers ported with MacPorts, cf [[Nokia Build Instructions]]
