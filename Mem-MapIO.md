@@ -1,4 +1,4 @@
-# Physical RAM Map
+# IO Memory Map
 
 see also: [[Memory Map|Memory Map]]
 
