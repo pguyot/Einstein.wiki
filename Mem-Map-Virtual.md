@@ -8,7 +8,7 @@ see also: [[Memory Map]]
   <tr><td>...</td><td></td></tr>
   <tr><td>0x01800000<br>0x0180FFFF</td><td>at 0x00013000, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0x01a00000<br>0x01C1FFFF</td><td>ROM Jump Tables at 0x00002000, Domain 0, may get patched, sparse use</td></tr>
+  <tr><td>0x01A00000<br>0x01C1FFFF</td><td>ROM Jump Tables at 0x00002000, Domain 0, may get patched, sparse use</td></tr>
   <tr><td>...</td><td></td></tr>
   <tr><td>0x01D80000<br>0x01d9FFFF</td><td>Magic Pointer Table at 0x003AF000, Domain 0, may get patched, sparse use</td></tr>
   <tr><td>...</td><td></td></tr>
