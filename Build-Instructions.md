@@ -51,7 +51,7 @@ An MD5 checksum of a known working ROM dump is 70dc5f5f3102e44f15dc93f356b98add.
   1. K is part of the repository. You may have to update Makefiles. Unfortunately it vanished from SourceForge
   1. Compile K with Jam with `cd <path_to_K>/_Build_/Jam/ && jam`
   1. Get libffi. On OS X, I suggest getting with MacPorts.  There seem to be pre-built copies for various platforms in the Einstein project in svn too.
-  1. Compile Einstein with Jam with `cd <path_to_einstein>/_Build_/Jam/ && jam -sK=<path_to_K>` or `cd <path_to_einstein>/*Build*/Jam/ && jam -sK=<path_to_K> -sC++FLAGS=-I/path/to/libffi/include -sCCFLAGS=-I/path/to/libffi/include -sLINKFLAGS=-I/path/to/libffi/include` if libffi isn't installed in a standard path that the compiler will find.  For example:
+  1. Compile Einstein with Jam with `cd <path_to_einstein>/_Build_/Jam/ && jam -sK=<path_to_K>` or `cd <path_to_einstein>/_Build_/Jam/ && jam -sK=<path_to_K> -sC++FLAGS=-I/path/to/libffi/include -sCCFLAGS=-I/path/to/libffi/include -sLINKFLAGS=-I/path/to/libffi/include` if libffi isn't installed in a standard path that the compiler will find.  For example:
 
 `jam -sjittarget=generic -sC++FLAGS="-I/usr/local/include -I/root/einstein/Einstein/libffi-linux/include/ -L/root/einstein/Einstein/libffi-linux/lib" -sCCFLAGS="-I/usr/local/include -I/root/einstein/Einstein/libffi-linux/include/ -L/root/einstein/Einstein/libffi-linux/lib"  -sK=/root/K/`
 
