@@ -1,12 +1,14 @@
-# One-sentence summary of this page.
+# Memory Map: ROM
 
-see also: [[Memory Map|Memory Map]]
+see also: [[Memory Map]]
 
 The Newton ROM is devided into two major parts. The first part is the code that is executed at startup and during run time. The second part is a "ROM Extension". NewtonOS supports multiple ROM Extensions that contain all kinds of data.
 
 An optional ROM extension can be placed at 8MB. Einstein uses this REx to replace the original NewtonOS drives with Einstein specific drivers that call native code to do their business.
 
-`00000000` to `007fffff`
-|| `00000000`<br>8MB<br>`0071FC48` || [NewtonOS](MemMapROMOS) ||
-|| `0071FC4C`<br>900kB<br>`0x7FB810` || [ROM Extension](MemMapROMRex) (REx) ||
-|| `7FB814`<br>4MB<br>`007fffff` || (empty) ||
+<table>
+<tr><td>0x00000000 to 0x007fffff</td><td></td></tr>
+<tr><td>0x00000000<br>8MB<br>0x0071FC48</td><td>NewtonOS [[Mem MapROMOS]]</td></tr>
+<tr><td>0x0071FC4C<br>900kB<br>0x7FB810</td><td>ROM Extension (REx)</td></tr>
+<tr><td>0x007FB814<br>4MB<br>0x007FFFFF</td><td>(empty)</td></tr>
+</table>
