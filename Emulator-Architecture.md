@@ -2,6 +2,8 @@
 
 (...work in progress...)
 
+(continued in [[Emulator Architecture Part 2]])
+
 ## Primer
 
 Here is an collection of information explaining why the Newton OS is such a great operating system, and why emulation and simulation could be solved so elegantly in Einstein: [[Newton Architecture]]
