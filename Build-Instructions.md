@@ -8,7 +8,7 @@ For now, the Einstein ROM Extension (REX) can only be built using Apple Newton C
 
 For your convenience, a binary of the Einstein REX is available under the `_Data_` directory.  (Note: The REX is not the ROM. We cannot distribute the ROM. Please read "About the ROM" below.)
 
-Please see KnownIssues for some issues you may encounter while running Einstein.
+Please see [[Known Issues]] for some issues you may encounter while running Einstein.
 
 ## Building on OS X, for OS X, using Xcode
 
