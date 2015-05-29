@@ -6,7 +6,7 @@ Einstein relies on a framework called "K" which is included in the repository. I
 
 For now, the Einstein ROM Extension (REX) can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev) and running in Mac OS 9 or Classic on Mac OS X.
 
-For your convenience, a binary of the Einstein REX is available under the `Data` directory.
+For your convenience, a binary of the Einstein REX is available under the `Data` directory.  (Note: The REX is not the ROM. We cannot distribute the ROM. Please read "About the ROM" below.)
 
 Please see KnownIssues for some issues you may encounter while running Einstein.
 
