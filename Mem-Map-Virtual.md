@@ -1,6 +1,6 @@
 # Virtual Memory Map
 
-see also: [[Memory Map|Newton OS 2.1 Physical Memory Map]]
+see also: [[Memory Map]]
 
 <table>
   <tr><td>`00000000`</td><td>ROM at `00000000`, Domain 0 (unless patched!)</td></tr>
