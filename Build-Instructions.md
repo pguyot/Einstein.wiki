@@ -10,17 +10,17 @@ For your convenience, a binary of the Einstein REX is available under the `Data`
 
 Please see KnownIssues for some issues you may encounter while running Einstein.
 
-## Building on MacOS X, for MacOS X, using Xcode
+## Building on OS X, for OS X, using Xcode
 
   1. Get the latest Xcode from Apple and install it.
-  1. Open Einstein.xcodeproj, located in `Build/Xcode6` 
+  1. Open Einstein.xcodeproj, located in `_Build_/Xcode6` 
   1. Choose "Einstein" as your Active Target.
   1. Build!
 
-## Building on MacOS X, for iOS, using Xcode
+## Building on OS X, for iOS, using Xcode
 
   1. Get the latest Xcode with iOS SDK from Apple and install it.
-  1. Open Einstein.xcodeproj, located in `Build/Xcode6`
+  1. Open Einstein.xcodeproj, located in `_Build_/Xcode6`
   1. Choose "iOSEinstein" as your Active Target.
   1. From the same menu, choose whether you are building for Simulator or Device (actual hardware).
   1. From the same menu, choose either iPad or iPhone as a target. (for example: iPhone Simulator 4.2)
