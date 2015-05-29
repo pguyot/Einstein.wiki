@@ -20,7 +20,7 @@ Einstein.rex is a Newton ROM extension, built with the Newton developer tools in
 
 The flash file simulates the on-board flash memory of an actual Newton.  It is created and initialized the first time the emulator is run.  The file is eight megabytes in size, consisting of two "banks" of four megabytes each.  The TFlash class provides the interface to the flash memory.  The TFlash object is "owned" by TMemory, which is in turn owned by TEmulator.
 
-On Mac OS X, the flash file is created in ~/Library/Application Support/Einstein Platform
+On OS X, the flash file is created in ~/Library/Application Support/Einstein Platform
 
 ## First Startup
 
@@ -44,7 +44,7 @@ The sound manager provides an interface to the host OS's sound hardware.  It rec
 
 TNullSoundManager is a direct subclass that provides no sound input/output capabilities.
 
-On Mac OS X and iOS, TSoundManager is subclassed by TBufferedSoundManager which is in turn subclassed by TCoreAudioSoundManager.
+On OS X and iOS, TSoundManager is subclassed by TBufferedSoundManager which is in turn subclassed by TCoreAudioSoundManager.
 
 For other platforms, the open source portaudio library is used via the TPortAudioSoundManager subclass of TBufferedSoundManager.
 
@@ -52,7 +52,7 @@ For other platforms, the open source portaudio library is used via the TPortAudi
 
 TScreenManager is an abstract base class that handles display screen output and pen/keyboard input in a host-agnostic way.
 
-For iOS, it is subclassed by TIOSScreenManager.  For Mac OS X, TCocoaScreenManager.
+For iOS, it is subclassed by TIOSScreenManager.  For OS X, TCocoaScreenManager.
 
 TScreenManager supplies basic bitmap blitting functions designed to work in any of the emulated Newton's screen orientations.  It is up to the subclass to display the emulated Newton's bitmap.
 
