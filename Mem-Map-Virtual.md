@@ -3,69 +3,69 @@
 see also: [[Memory Map]]
 
 <table>
-  <tr><td>00000000</td><td>ROM at 00000000, Domain 0 (unless patched!)</td></tr>
-  <tr><td>00800000 <br> 00f00000</td><td>ROM Extension at 00800000, Domain 0</td></tr>
+  <tr><td>0x00000000</td><td>ROM at 0x00000000, Domain 0 (unless patched!)</td></tr>
+  <tr><td>0x00800000<br>0x00f00000</td><td>ROM Extension at 0x00800000, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>01800000 <br>  0180ffff</td><td>at 00013000, Domain 0</td></tr>
+  <tr><td>0x01800000<br>0x0180FFFF</td><td>at 0x00013000, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>01a00000 <br>  01c1ffff</td><td>ROM Jump Tables at 00002000, Domain 0, may get patched, sparse use</td></tr>
+  <tr><td>0x01a00000<br>0x01C1FFFF</td><td>ROM Jump Tables at 0x00002000, Domain 0, may get patched, sparse use</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>01d80000 <br>  01d9ffff</td><td>Magic Pointer Table at 003af000, Domain 0, may get patched, sparse use</td></tr>
+  <tr><td>0x01D80000<br>0x01d9FFFF</td><td>Magic Pointer Table at 0x003AF000, Domain 0, may get patched, sparse use</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>01e00000 <br>  01efffff</td><td>REx Jump Table at 007ee000, Domain 0, may get patched, sparse use</td></tr>
+  <tr><td>0x01E00000<br>0x01EFFFFF</td><td>REx Jump Table at 0x007EE000, Domain 0, may get patched, sparse use</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>03500000 <br> 03cfffff</td><td>Mirror of ROM at 00000000, rw/ro, Domain 0</td></tr>
+  <tr><td>0x03500000<br>0x03CFFFFF</td><td>Mirror of ROM at 0x00000000, rw/ro, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>04000000 <br> 040fffff</td><td>Mirror of ROM start at 00000000, rw/ro, Domain 0</td></tr>
+  <tr><td>0x04000000<br>0x040FFFFF</td><td>Mirror of ROM start at 0x00000000, rw/ro, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>05000000 <br> 051fffff</td><td>Mirror of first half of Flash Bank 1 at 02000000, rw/rw, Domain 0</td></tr>
+  <tr><td>0x05000000<br>0x051FFFFF</td><td>Mirror of first half of Flash Bank 1 at 0x02000000, rw/rw, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0c000000 <br> 0c000fff</td><td>RAM, 1k rw/na blocks, Domain 0</td></tr>
-  <tr><td></td><td>0c000400: Kernel Stack, maps to 04004000</td></tr>
+  <tr><td>0x0C000000<br>0x0C000FFF</td><td>RAM, 1k rw/na blocks, Domain 0</td></tr>
+  <tr><td></td><td>0x0C000400: Kernel Stack, maps to 0x04004000</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0c002000 <br> 0c008fff</td><td>RAM, 1k rw/na blocks, Domain 0</td></tr>
-  <tr><td></td><td>0c002c00: IRQ Stack</td></tr>
-  <tr><td></td><td>0c003400: FIQ Stack</td></tr>
-  <tr><td></td><td>0c004000: svc Stack</td></tr>
-  <tr><td></td><td>0c004c00: Abort Stack</td></tr>
-  <tr><td></td><td>0c006000: Undef Stack</td></tr>
-  <tr><td></td><td>0c007400: User Stack</td></tr>
+  <tr><td>0x0C002000<br>0x0C008FFF</td><td>RAM, 1k rw/na blocks, Domain 0</td></tr>
+  <tr><td></td><td>0x0C002C00: IRQ Stack</td></tr>
+  <tr><td></td><td>0x0C003400: FIQ Stack</td></tr>
+  <tr><td></td><td>0x0C004000: svc Stack</td></tr>
+  <tr><td></td><td>0x0C004C00: Abort Stack</td></tr>
+  <tr><td></td><td>0x0C006000: Undef Stack</td></tr>
+  <tr><td></td><td>0x0C007400: User Stack</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0c100000 <br> 0c125fff</td><td>RAM, rw/rw, Domain 2</td></tr>
-  <tr><td></td><td>0c100000: Kernel Domain Heap Base</td></tr>
-  <tr><td></td><td>0c100800: gKernelArea, Kernel Globals Base (end = 0c107e14), many symbols available here!</td></tr>
+  <tr><td>0x0C100000<br>0x0C125FFF</td><td>RAM, rw/rw, Domain 2</td></tr>
+  <tr><td></td><td>0x0C100000: Kernel Domain Heap Base</td></tr>
+  <tr><td></td><td>0x0C100800: gKernelArea, Kernel Globals Base (end = 0x0C107E14), many symbols available here!</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0c200000 <br> 0c205fff</td><td>RAM, rw/rw, Domain 3</td></tr>
+  <tr><td>0x0C200000<br>0x0C205FFF</td><td>RAM, rw/rw, Domain 3</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0c310000 <br> 0c328fff</td><td>RAM, rw/rw, Domain 3, only 1k or 2k blocks</td></tr>
+  <tr><td>0x0C310000<br>0x0C328FFF</td><td>RAM, rw/rw, Domain 3, only 1k or 2k blocks</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0c600000 <br> 0c675fff</td><td>RAM, rw/rw, Domain 0</td></tr>
+  <tr><td>0x0C600000<br>0x0C675FFF</td><td>RAM, rw/rw, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0c984000 <br> 0c984fff</td><td>RAM, rw/rw, Domain 0, 2k block</td></tr>
+  <tr><td>0x0C984000<br>0x0C984FFF</td><td>RAM, rw/rw, Domain 0, 2k block</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0ca6b000 <br> 0ca8ffff</td><td>RAM, rw/rw, Domain 0</td></tr>
+  <tr><td>0x0CA6b000<br>0x0CA8FFFF</td><td>RAM, rw/rw, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0cc79000 <br> 0ccedfff</td><td>RAM, rw/rw, Domain 0</td></tr>
+  <tr><td>0x0CC79000<br>0x0CCEDFFF</td><td>RAM, rw/rw, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0cd58000 <br> 0cdfefff</td><td>RAM, rw/rw, Domain 0</td></tr>
+  <tr><td>0x0CD58000<br>0x0CDFEFFF</td><td>RAM, rw/rw, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0ce17000 <br> 0ce17fff</td><td>RAM, rw/rw, Domain 0, 1k</td></tr>
+  <tr><td>0x0CE17000<br>0x0CE17FFF</td><td>RAM, rw/rw, Domain 0, 1k</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0ce30000 <br> 0ce30fff</td><td>RAM, rw/rw, Domain 0, 1k</td></tr>
+  <tr><td>0x0CE30000<br>0x0CE30FFF</td><td>RAM, rw/rw, Domain 0, 1k</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0f000000 <br> 2fffffff</td><td>hardware registers, maps to self, rw/rw, Domain 0</td></tr>
+  <tr><td>0x0F000000<br>0x2FFFFFFF</td><td>hardware registers, maps to self, rw/rw, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>30000000</td><td>Flash Memory Bank 1 at 02000000, rw/ro, Domain 0</td></tr>
-  <tr><td>30400000 <br> 30700000</td><td>Flash Memory Bank 2 at 10000000, rw/ro, Domain 0</td></tr>
+  <tr><td>0x30000000</td><td>Flash Memory Bank 1 at 0x02000000, rw/ro, Domain 0</td></tr>
+  <tr><td>0x30400000 <br>0x30700000</td><td>Flash Memory Bank 2 at 0x10000000, rw/ro, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>34000000</td><td>Flash Memory Bank 1 at 02000000, rw/rw, Domain 0</td></tr>
-  <tr><td>34400000 <br> 34700000</td><td>Flash Memory Bank 2 at 10000000, rw/rw, Domain 0</td></tr>
+  <tr><td>0x34000000</td><td>Flash Memory Bank 1 at 0x02000000, rw/rw, Domain 0</td></tr>
+  <tr><td>0x34400000<br>0x34700000</td><td>Flash Memory Bank 2 at 0x10000000, rw/rw, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>60000000</td><td>This area seems to be mapping Flash content into RAM (packages, large binaries, etc.)</td></tr>
+  <tr><td>0x60000000</td><td>This area seems to be mapping Flash content into RAM (packages, large binaries, etc.)</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>9c000000 <br> 9fffffff</td><td>maps to PCMCIA Control 0 at 3c000000, rw/rw, Domain 1</td></tr>
+  <tr><td>0x9c000000<br>0x9fffffff</td><td>maps to PCMCIA Control 0 at 0x3C000000, rw/rw, Domain 1</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>ac000000 <br> afffffff</td><td>maps to PCMCIA Control 1 at 4c000000, rw/rw, Domain 1</td></tr>
+  <tr><td>0xac000000<br>0xAFFFFFFF</td><td>maps to PCMCIA Control 1 at 0x4C000000, rw/rw, Domain 1</td></tr>
 </table>
 
-End of MMU table. A physical device would have additional mappings for the virtual Screen Memory at e0000000 and maybe others. If a ROM patch was applied, many entries in this table would be quite different.
+End of MMU table. A physical device would have additional mappings for the virtual Screen Memory at 0xE0000000 and maybe others. If a ROM patch was applied, many entries in this table would be quite different.
