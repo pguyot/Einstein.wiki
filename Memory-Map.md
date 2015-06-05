@@ -11,7 +11,7 @@ see also: [[Mem Map Virtual]]
   <tr><td>...</td></tr>
   <tr><td>0x04000000<br>4MB<br>0x043FFFFF</td><td>[[Mem MapRAM]]</td></tr>
   <tr><td>...</td></tr>
-  <tr><td>0x0f000000<br>?MB<br>0x0FFFFFFF</td><td>[[Mem MapIO]]</td></tr>
+  <tr><td>0x0F000000<br>?MB<br>0x0FFFFFFF</td><td>[[Mem MapIO]]</td></tr>
   <tr><td>...</td></tr>
   <tr><td>0x10000000<br>4MB<br>0x103FFFFF</td><td>2nd Flash Memory Bank</td></tr>
   <tr><td>...</td></tr>
