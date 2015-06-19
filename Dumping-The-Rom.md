@@ -47,9 +47,10 @@ Steps:
 
 - Launch Einstein Platform (the GUI version).
 - Choose Dump ROM from the Einstein menu.
-￼￼￼- Type the IP address of your Newton.
 
 ![Dump ROM Menu Item](https://raw.githubusercontent.com/pguyot/Einstein/master/Documentation/DumpROMMenuItem.png)
+
+￼￼￼- Type the IP address of your Newton.
 
 ![Dump ROM Panel](https://raw.githubusercontent.com/pguyot/Einstein/master/Documentation/DumpROMPanel.png)
 
