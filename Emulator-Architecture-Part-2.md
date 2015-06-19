@@ -90,7 +90,7 @@ Getting this set up to build is a little tricky.  You will want to download and 
     $ ./configure --prefix=/opt/llvm-osx --enable-optimized --disable-assertions --enable-libcpp=yes
     $ make -j4
 
-Then, in the _Build_/Xcode folder, locate and run the BuildEinsteinLLVMConfig.sh script.  This will locate your llvm installation and generate a file named EinsteinLLVM.xcconfig, which must be copied into _Build_/Xcode before Einstein can be built.
+Then, in the `_Build_/Xcode` folder, locate and run the BuildEinsteinLLVMConfig.sh script.  This will locate your llvm installation and generate a file named EinsteinLLVM.xcconfig, which must be copied into `_Build_/Xcode` before Einstein can be built.  The xcconfig file may get written to the root directory of the filesystem -- I'm not sure why.
 
 ### The Retargeting JIT
 
