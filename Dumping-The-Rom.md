@@ -50,7 +50,7 @@ Steps:
 
 ![Dump ROM Menu Item](https://raw.githubusercontent.com/pguyot/Einstein/master/Documentation/DumpROMMenuItem.png)
 
-￼￼￼- Type the IP address of your Newton.
+- Type the IP address of your Newton.
 
 ![Dump ROM Panel](https://raw.githubusercontent.com/pguyot/Einstein/master/Documentation/DumpROMPanel.png)
 
