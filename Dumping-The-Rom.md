@@ -11,7 +11,7 @@ Requirements:
 - A computer running a Mac OS version less than OS X, or the Classic environment
 - Hammer or Newtsbug (they can be found on UNNA, http://www.unna.org/)
 - A serial connection between your Newton and the Mac:
-  – a built-in serial port for computers booting in MacOS < X 
+  – a built-in serial port for computers booting in Mac OS versions less than OS X 
   – or a USB to Serial port adapter compatible with Classic.
 
 Steps:
