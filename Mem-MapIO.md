@@ -6,9 +6,10 @@ This is not very detailed and not very much sorted at all. Please update.
 
 Physical Map:
 <table>
-<tr><td>0x0F001000</td><td>First I/O address</td></tr>
+<tr><td>0x0F001000</td><td>04RAMSize<br>(First I/O address)</td></tr>
 <tr><td>0x0F086C00</td><td>Start of DMA Controller</td></tr>
 <tr><td>0x0F110000</td><td>Power Supply Control</td></tr>
+<tr><td>0x0F110400</td><td>High Speed Clock</td></tr>
 <tr><td>0x0F181000</td><td>Real Time Clock</td></tr>
 <tr><td>0x0F181400</td><td>Alarm Time</td></tr>
 <tr><td>0x0F181800</td><td>GPIO Timer</td></tr>
