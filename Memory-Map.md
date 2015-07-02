@@ -4,7 +4,7 @@ see also: [[Mem Map Virtual]] for MMU table info
 
 
 <table>
-  <tr><td>0x00000000<br>8MB<br>0x007FFFFF</td><td>ROM image (see: [[Mem MapROM]])</td></tr>
+  <tr><td>0x00000000<br>8MB<br>0x007FFFFF</td><td>ROM image (see: [[Mem MapROM]] and [[Mem MapROMOS]])</td></tr>
   <tr><td>0x00800000<br>8MB<br>0x00FFFFFF</td><td>(Einstein ROM Extension)</td></tr>
   <tr><td>...</td><td></td></tr>
   <tr><td>0x02000000<br>4MB<br>0x023FFFFF</td><td>1st Flash Memory Bank</td></tr>
