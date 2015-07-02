@@ -14,7 +14,7 @@ see also: [Newton ROM](MemMapROM)
   <tr><td>0x000194D8 - 0x0001955B</td><td>???</td></tr>
   <tr><td>0x0001955C - 0x0001A0EF</td><td>ARM Code (DiagBootStub)</td></tr>
   <tr><td>0x0001A0F0 - 0x0001A24B</td><td>???</td></tr>
-  <tr><td>0x0001A24C - 0x0001A617</td><td>Code</td></tr>
+  <tr><td>0x0001A24C - 0x0001A617</td><td>ARM Code</td></tr>
   <tr><td>0x0001A618 - 0x00021438</td><td>Unknown Jump Table (into ROM Patch Table)</td></tr>
   <tr><td>0x00021438 - 0x003AE58B</td><td>ARM code</td></tr>
   <tr><td>0x003AE58C - 0x003AEFFF</td><td>???</td></tr>
