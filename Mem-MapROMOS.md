@@ -3,7 +3,7 @@
 see also: [Newton ROM](MemMapROM)
 
 <table>
-  <tr><td>0x00000000 - 0x0000001F</td><td>ARM CPU Interrupt vectors</td></tr>
+  <tr><td width="50%">0x00000000 - 0x0000001F</td><td>ARM CPU Interrupt vectors</td></tr>
   <tr><td>0x00000020 - 0x000003FF</td><td>Data chunk</td></tr>
   <tr><td>0x00000400 - 0x000007FF</td><td>MMU Table for the first 256k of ROM</td></tr>
   <tr><td>0x00000800 - 0x00001FFF</td><td>???</td></tr>
