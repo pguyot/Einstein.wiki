@@ -1,4 +1,4 @@
-These addresses contain ARM branch instructions (B) that are called when the corresponding events occur.
+These addresses contain ARM unconditional branch instructions (B) that are called when the corresponding events occur.
 
 <table>
 <tr><td>0x00000000</td><td>Reset</td></tr>
