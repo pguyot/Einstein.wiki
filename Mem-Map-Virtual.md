@@ -3,7 +3,7 @@
 see also: [[Memory Map]]
 
 <table>
-  <tr><td>0x00000000</td><td>ROM at 0x00000000, Domain 0 (unless patched!)</td></tr>
+  <tr><td>0x00000000</td><td>ROM at 0x00000000, Domain 0 (unless patched!) (see also [[Mem MapROM]] and [[Mem MapROMOS]]</td></tr>
   <tr><td>0x00800000<br>0x00F00000</td><td>ROM Extension at 0x00800000, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
   <tr><td>0x01800000<br>0x0180FFFF</td><td>at 0x00013000, Domain 0</td></tr>
