@@ -21,7 +21,7 @@ see also: [[Memory Map]]
   <tr><td>0x05000000<br>0x051FFFFF</td><td>Mirror of first half of Flash Bank 1 at 0x02000000, rw/rw, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
   <tr><td>0x0C000000<br>0x0C000FFF</td><td>RAM, 1k rw/na blocks, Domain 0</td></tr>
-  <tr><td></td><td>0x0C000400: Kernel Stack, maps to 0x04004000</td></tr>
+  <tr><td>0x0C000400</td><td>Kernel Stack, maps to 0x04004000</td></tr>
   <tr><td>...</td><td></td></tr>
   <tr><td>0x0C002000<br>0x0C008FFF</td><td>RAM, 1k rw/na blocks, Domain 0</td></tr>
   <tr><td></td><td>0x0C002C00: IRQ Stack</td></tr>
