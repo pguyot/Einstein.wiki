@@ -1,3 +1,5 @@
+These addresses contain ARM branch instructions (B) that are called when the corresponding events occur.
+
 <table>
 <tr><td>0x00000000</td><td>Reset</td></tr>
 <tr><td>0x00000004</td><td>Undefined Instruction</td></tr>
