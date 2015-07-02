@@ -2,9 +2,8 @@
 
 see also: [[Memory Map|Memory Map]]
 
-This is not very detailed and not very much sorted at all. Please update.
+Hardware registers mapped into memory. Update if you know more!
 
-Physical Map:
 <table>
 <tr><td>0x0F001000</td><td>04RAMSize<br>(First I/O address)</td></tr>
 <tr><td>0x0F086C00</td><td>Start of DMA Controller</td></tr>
