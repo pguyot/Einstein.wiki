@@ -33,7 +33,7 @@ see also: [[Memory Map]]
   <tr><td>...</td><td></td></tr>
   <tr><td>0x0C100000<br>0x0C125FFF</td><td>RAM, rw/rw, Domain 2</td></tr>
   <tr><td></td><td>0x0C100000: Kernel Domain Heap Base</td></tr>
-  <tr><td></td><td>0x0C100800: gKernelArea, Kernel Globals Base (end = 0x0C107E14), many symbols available here! See: [[Memory Map Kernel Area]]</td></tr>
+  <tr><td></td><td>0x0C100800: gKernelArea, Kernel Globals Base (end = 0x0C107E14), many symbols available here! See: [[Mem Map Kernel Area]]</td></tr>
   <tr><td>...</td><td></td></tr>
   <tr><td>0x0C200000<br>0x0C205FFF</td><td>RAM, rw/rw, Domain 3</td></tr>
   <tr><td>...</td><td></td></tr>
