@@ -1,5 +1,10 @@
+**Note:** Additional links to be added from:
+
++ http://wwnc.newtontalk.net/resources/
++ http://myapplenewton.blogspot.ca/search/label/Einstein?view=classic
+
 ### 2014
-+ [Jake from the Newton Underground starts programming for Einstein](http://myapplenewton.blogspot.com/2014/11/jake-from-newton-underground-starts.html) (My Apple Newton)
++ [Jake from Newton Underground starts programming for Einstein](http://myapplenewton.blogspot.com/2014/11/jake-from-newton-underground-starts.html) (My Apple Newton)
 + [Matthias opens a new Einstein page](http://myapplenewton.blogspot.com/2014/07/matthias-opens-new-einstein-page.html) (My Apple Newton)
 + [Simulating the Apple MessagePad](http://www.elektriktrick.com/NewtOS.html) (Matthias Melcher)
 + [Melcher makes breakthrough on Einstein](http://myapplenewton.blogspot.com/2014/07/melcher-makes-breakthrough-on-einstein.html) (My Apple Newton)
@@ -31,3 +36,6 @@
 
 ### 2007
 + [Einstein: the Newton OS emulator](http://newtonpoetry.com/2007/12/03/einstein-the-newton-os-emulator/) (Newton Poetry)
+
+### 2006
++ [Newton OS running on Sharp Zaurus at Worldwide Newton Conference](http://web.archive.org/web/20080214130028/http://www.macmerc.com/news/newton/2971) (MacMerc)
