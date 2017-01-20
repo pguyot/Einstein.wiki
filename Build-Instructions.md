@@ -8,9 +8,9 @@ To run, Einstein requires a specially compiled Newton ROM extension (REx) file, 
 
 ## About the ROM extension (REx)
 
-For now, the ROM extension can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev) and running in Mac OS 9 or Classic on macOS.
+For now, the ROM extension can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev).  The NewtonDev tools require a Mac OS 9 or Mac OS X "Classic" environment.
 
-For your convenience, a binary of the Einstein REx is available under the `_Data_` directory.  (Note: The REx is not the ROM. We cannot distribute the ROM. Please read "About the ROM" below.)
+For your convenience, a pre-built binary of the Einstein REx is included under the `_Data_` directory.  (Note: The REx is not the ROM. We cannot distribute the ROM. Please read "About the ROM" below.)
 
 Please see [[Known Issues]] for some issues you may encounter while running Einstein.
 
