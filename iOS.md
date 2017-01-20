@@ -8,7 +8,7 @@ Einstein Emulator requires an MP2x00 US ROM image.
 The ROM file must be named 717006.rom and copied to 
 your device using the iTunes File Sharing feature.
 
-If you are running the iOS build in the simulator and the ROM file is missing, a message will be logged to Xcode console that tells you the path where the ROM file should be copied to.
+If you are running the iOS build in the simulator and the ROM file is missing, a message will be logged to the Xcode console that tells you the path where the ROM file should be copied to.
 
 ## Installing the ROM
 
