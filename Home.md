@@ -8,6 +8,8 @@ https://github.com/pguyot/Einstein/releases/tag/2017.1.0
 
 This release includes binaries for macOS and Ubuntu.
 
+iOS is also supported, however you must build the project from source as we cannot distribute Einstein on the App Store.
+
 ## Obtaining the ROM
 
 A Newton ROM file is required to run Einstein.  We cannot distribute the ROM file.  If you own a Newton device, you may be able to dump your own ROM file from it.  See [[Dumping The Rom]] for more information.
