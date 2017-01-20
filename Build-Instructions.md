@@ -8,7 +8,7 @@ To run, Einstein requires a specially compiled Newton ROM extension (REx) file, 
 
 ## About the ROM extension (REx)
 
-For now, the ROM extension can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev) and running in Mac OS 9 or Classic on OS X.
+For now, the ROM extension can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev) and running in Mac OS 9 or Classic on macOS.
 
 For your convenience, a binary of the Einstein REx is available under the `_Data_` directory.  (Note: The REx is not the ROM. We cannot distribute the ROM. Please read "About the ROM" below.)
 
@@ -26,7 +26,7 @@ For the iOS simulator, the path to this file will be something like: `/(Home)/Li
 
 For an iOS device, use iTunes to copy the ROM file to the device as described on the [[iOS]] page.
 
-For OS X, the ROM file can be selected at runtime.
+For macOS, the ROM file can be selected at runtime.
 
 An MD5 checksum of a known working ROM dump is 70dc5f5f3102e44f15dc93f356b98add.
 
