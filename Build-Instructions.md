@@ -47,7 +47,7 @@ An MD5 checksum of a known working ROM dump is 70dc5f5f3102e44f15dc93f356b98add.
 
 ## Building on Linux, for Linux, using Jam
 
-The following build process has been tested on a virtual machine running a completely fresh install of Ubuntu 16.04.1 Desktop (64-bit) configured with 2 GB of RAM.
+The following build process has been tested on a virtual machine running a completely fresh install of Ubuntu 16.04.1 Desktop (64-bit) configured with 2 GB of RAM.  You may have trouble building with less RAM.
 
 * Install dependencies
   * `sudo apt install git`
