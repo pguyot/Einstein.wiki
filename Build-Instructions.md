@@ -30,14 +30,14 @@ For OS X, the ROM file can be selected at runtime.
 
 An MD5 checksum of a known working ROM dump is 70dc5f5f3102e44f15dc93f356b98add.
 
-## Building on OS X, for OS X, using Xcode
+## Building on macOS, for macOS, using Xcode
 
   1. Get the latest Xcode from Apple and install it.
   1. Open Einstein.xcodeproj, located in `_Build_/Xcode` 
   1. Choose "Einstein" as your Active Target.
   1. Build!
 
-## Building on OS X, for iOS, using Xcode
+## Building on macOS, for iOS, using Xcode
 
   1. Get the latest Xcode with iOS SDK from Apple and install it.
   1. Open Einstein.xcodeproj, located in `_Build_/Xcode`
