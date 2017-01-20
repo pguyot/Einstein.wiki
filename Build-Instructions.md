@@ -20,13 +20,11 @@ Einstein requires an 8 MB Newton ROM dump image (8,388,608 bytes exactly) to run
 
 Development efforts are currently concentrated on the 717006 ROM, which corresponds to Apple's last official release of Newton OS -- version 2.1.
 
-For iOS builds, it must be named `717006.rom` and in the application's Documents folder at runtime.
+For iOS builds, it must be named `717006.rom` and in the application's Documents folder at runtime.  For an iOS device, use iTunes File Sharing to copy the ROM file to the device as described on the [[iOS]] page.
 
-For the iOS simulator, the path to this file will be something like: `/(Home)/Library/Application Support/iPhone Simulator/(SDK Version)/Applications/(Einstein UUID)/Documents/717006.rom`
+If you are running the iOS build in the simulator and the ROM file is missing, a message will be logged to Xcode console that tells you the path where the ROM file should be copied to.
 
-For an iOS device, use iTunes to copy the ROM file to the device as described on the [[iOS]] page.
-
-For macOS, the ROM file can be selected at runtime.
+For macOS, the ROM file can be located at runtime.
 
 An MD5 checksum of a known working ROM dump is 70dc5f5f3102e44f15dc93f356b98add.
 
