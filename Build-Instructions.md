@@ -22,7 +22,7 @@ Development efforts are currently concentrated on the 717006 ROM, which correspo
 
 For iOS builds, it must be named `717006.rom` and in the application's Documents folder at runtime.  For an iOS device, use iTunes File Sharing to copy the ROM file to the device as described on the [[iOS]] page.
 
-If you are running the iOS build in the simulator and the ROM file is missing, a message will be logged to Xcode console that tells you the path where the ROM file should be copied to.
+If you are running the iOS build in the simulator and the ROM file is missing, a message will be logged to the Xcode console that tells you the path where the ROM file should be copied to.
 
 For macOS, the ROM file can be located at runtime.
 
