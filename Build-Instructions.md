@@ -6,13 +6,15 @@ Einstein can currently be built for macOS and iOS using Xcode, or for Linux usin
 
 To run, Einstein requires a specially compiled Newton ROM extension (REx) file, and a Newton ROM dump.
 
-## About the ROM extension (REx)
+Please see [[Known Issues]] for some issues you may encounter while running Einstein.
 
-For now, the ROM extension can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev).  The NewtonDev tools require a Mac OS 9 or Mac OS X "Classic" environment.
+## About the ROM extension (REx)
 
 For your convenience, a pre-built binary of the Einstein REx is included under the `_Data_` directory.  (Note: The REx is not the ROM. We cannot distribute the ROM. Please read "About the ROM" below.)
 
-Please see [[Known Issues]] for some issues you may encounter while running Einstein.
+On macOS and iOS builds, the REx is automatically compiled into the Einstein app bundle, and does not need to be manually located at runtime.  On Linux builds, the REx file must be copied into Einstein's data directory.
+
+For now, the ROM extension can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev).  The NewtonDev tools require a Mac OS 9 or Mac OS X "Classic" environment.
 
 ## About the ROM
 
