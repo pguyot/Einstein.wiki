@@ -2,16 +2,6 @@
 
 This is a list of steps that can be taken to improve emulation speed, targeting a mostly native implementation of NewtonOS for a wide range of hosts.
 
-## The Idea
-
-January 28t, 2010: there we have it, the iPad. Nice shape, OK software, but not a Newton - of course.
-
-Since we have a working Newton Emulator for OS X and the iPhone SDK is pretty much only a reorganized Cocoa interface, and since the iPad's now running at 1 GHz, it may actually be the time to *move Einstein to the iPad*.
-
-It would still be a slow emulation, and that's where my call to all of you comes in: can we go from emulation to simulation to native code? Can we accelerate Einstein to run ten times faster, a hundred times? Can it be a made to run on *all* handheld devices out there? 
-
-Sure, we just need to focus! It's all there.
-
 ## Bottle Necks
 
 There are two bottle necks in the Newton emulation. Both can be widened or even removed, using native code and a fallback option for unexpected conditions. We can work on both bottle necks simultaneously.
@@ -57,5 +47,3 @@ The goal is to create drivers for many platforms and operating systems.
  - 4.3: enjoy!
 
 As a result, NewtonOS will run on any platform with over 200 MB of RAM, a pointing device, and a graphics screen. In terms of 2010: on pretty much anything - including the iPad.
-
-If enough capable people would get involved, I'd be happy to set up the development environment and dedicate a fixed amount of time per week. Much of the work has been done already, but has not been focused enough. This would be a great chance.
