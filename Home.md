@@ -15,3 +15,9 @@ A Newton ROM file is required to run Einstein.  We cannot distribute the ROM fil
 ## Building from source
 
 A good starting point is [[Build Instructions]].
+
+## Contributing
+
+For a good overview of our long-term plan for Einstein, please read [[Development Strategy]]. 
+
+[[Newton Architecture]] has some information on how we are able to emulate a Newton even without full knowledge of its proprietary chips.
