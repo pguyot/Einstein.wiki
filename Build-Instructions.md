@@ -49,45 +49,36 @@ An MD5 checksum of a known working ROM dump is 70dc5f5f3102e44f15dc93f356b98add.
 
 The following build process has been tested on a virtual machine running a completely fresh install of Ubuntu 16.04.1 Desktop (64-bit) configured with 2 GB of RAM.
 
-- Install dependencies
-
-* `sudo apt install git`
-* `sudo apt install jam`
-* `sudo apt install gcc-multilib`
-* `sudo apt install g++-multilib`
-* `sudo apt install libx11-dev`
-* `sudo apt install libx11-dev:i386`
-* `sudo apt install portaudio19-dev`
-* `sudo apt install libexpat-dev`
-
-- Clone the Einstein repository
-
-* `git clone https://github.com/pguyot/Einstein.git`
-
-- Build the "K" supporting library
-
-* `cd Einstein/K/_Build_/Jam`
-* `jam`
-  * Expect quite a few warnings and other messages
-  * If you see a message `failed Link build.LINUX/KLibsTests ... failed updating 1 target(s)`, that's OK, as long as `./build.LINUX/libk.a` now exists
-
-- Build Einstein
-
-* `cd ../../../_Build_/Jam`
-* `jam -starget=linux -sjittarget=generic -sC++FLAGS="-I../../libffi-linux/include -L../../libffi-linux/lib" -sCCFLAGS="-L../../libffi-linux/lib"`
-  * Expect quite a few warnings and other messages
-  * This might take a few minutes! Be patient!
-  * `build.LINUX/einstein` should now exist
-
-- Now to run it
-
-* `cd build.LINUX`
-* `mkdir data`
-* `cp ../../../_Data_/Einstein.rex data/`
-* (copy your Newton ROM file named "717006" to data/)
-* `LD_LIBRARY_PATH=../../../libffi-linux/lib`
-* `export LD_LIBRARY_PATH`
-* `./einstein data`
+* Install dependencies
+  * `sudo apt install git`
+  * `sudo apt install jam`
+  * `sudo apt install gcc-multilib`
+  * `sudo apt install g++-multilib`
+  * `sudo apt install libx11-dev`
+  * `sudo apt install libx11-dev:i386`
+  * `sudo apt install portaudio19-dev`
+  * `sudo apt install libexpat-dev`
+* Clone the Einstein repository
+  * `git clone https://github.com/pguyot/Einstein.git`
+* Build the "K" supporting library
+  * `cd Einstein/K/_Build_/Jam`
+  * `jam`
+    * Expect quite a few warnings and other messages
+    * If you see a message `failed Link build.LINUX/KLibsTests ... failed updating 1 target(s)`, that's OK, as long as `./build.LINUX/libk.a` now exists
+* Build Einstein
+  * `cd ../../../_Build_/Jam`
+  * `jam -starget=linux -sjittarget=generic -sC++FLAGS="-I../../libffi-linux/include -L../../libffi-linux/lib" -sCCFLAGS="-L../../libffi-linux/lib"`
+    * Expect quite a few warnings and other messages
+    * This might take a few minutes! Be patient!
+    * `build.LINUX/einstein` should now exist
+* Now to run it
+  * `cd build.LINUX`
+  * `mkdir data`
+  * `cp ../../../_Data_/Einstein.rex data/`
+  * (copy your Newton ROM file named "717006" to data/)
+  * `LD_LIBRARY_PATH=../../../libffi-linux/lib`
+  * `export LD_LIBRARY_PATH`
+  * `./einstein data`
 
 ## Legacy builds
 
