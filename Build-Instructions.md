@@ -28,6 +28,8 @@ If you are running the iOS build in the simulator and the ROM file is missing, a
 
 For macOS, the ROM file can be located at runtime.
 
+On Linux builds, the ROM file must be copied into Einstein's data directory.  You specify a path to this directory at runtime.
+
 An MD5 checksum of a known working ROM dump is 70dc5f5f3102e44f15dc93f356b98add.
 
 ## Building on macOS, for macOS, using Xcode
