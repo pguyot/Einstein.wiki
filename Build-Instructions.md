@@ -1,5 +1,3 @@
-# How to build Einstein
-
 ## General remarks
 
 Einstein can currently be built for macOS and iOS using Xcode, or for Linux using [Perforce Jam](http://www.perforce.com/jam/jam.html).
