@@ -58,7 +58,7 @@ When TJITCache is constructed, PMap is alloc'ed with enough space to store a poi
 
 The VMap is of type THashMapCache<SEntry>.  THashMapCache functions similarly to a traditional hash / associative array but is subject to some limitations which are laid out in comments at the top of THashMapCache.h.
 
-SEntry is a C struct which contains: a TJITGenericPage object, its physical address, a "key" (which appears to be the same as its physical address), doubly-linked-list style pointers to the next and previous SEntry, and a singly-linked-list pointer to the "next PA Entry"
+SEntry is a C struct which contains: a TJITGenericPage object, its physical address, its virtual address (the "key" field), doubly-linked-list style pointers to the next and previous SEntry, and a singly-linked-list pointer to the "next PA Entry" (Physical Address?)
 
 During TJITCache's construction, the VMap is initialized by iterating through memory pages until either the end of ROM is reached, or the hash map is full (currently defined as 128 entries).  Effectively, I think this pre-warms the cache with the first 128 KB of ROM.  This explains why when the emulator runs its first instruction, it already has a JITUnit in the cache for it.
 
