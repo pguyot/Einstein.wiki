@@ -1118,7 +1118,7 @@
 <tr><td>TrueRegion</td></tr>
 <tr><td>TRunScriptEvent</td></tr>
 <tr><td>TSaveScreenBits</td></tr>
-<tr><td>TScheduler</td></tr>
+<tr><td>[[TScheduler]]</td></tr>
 <tr><td>TSCPEvent</td></tr>
 <tr><td>TSCPLoader</td></tr>
 <tr><td>TSCPLoaderEventHandler</td></tr>
