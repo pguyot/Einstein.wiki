@@ -1,3 +1,5 @@
+## class
+
 <table>
    <tr><th>ROM Address</th><th>Jump Table Address</th><th>Name</th><th>Description</th></tr>
    <tr><td>0x001CC144 </td><td>0x01AEF7B0</td><td>TScheduler::TScheduler(void)</td><td></td></tr>
