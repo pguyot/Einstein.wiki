@@ -1219,7 +1219,7 @@
 <tr><td>TT30Capabilities</td></tr>
 <tr><td>TT4FaxLine</td></tr>
 <tr><td>TTabletDriver</td></tr>
-<tr><td>TTask</td></tr>
+<tr><td>[[TTask]]</td></tr>
 <tr><td>TTaskContainer</td></tr>
 <tr><td>TTaskQItem</td></tr>
 <tr><td>TTaskQueue</td></tr>
