@@ -6,7 +6,7 @@ NB: this is NOT for cross-compilation.
 3. 32-bit development libraries (`i386` or `i686` architecture, depending on your distribution) for:
   1. `glibc`
   2. `libX11`, `libXau`, `libffi`
-4. If you want sound, then you at least need ALSA libraries installed.  You may also want to install the native `portaudio` or `ao` libraries for your distribution.
+4. If you want sound, then you at least need ALSA libraries installed.  You may also want to install the native `portaudio` or `ao` libraries for your distribution (not required).
 5. Your legally obtained `717006.rom` file.
 
 # Compiling
