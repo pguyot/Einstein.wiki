@@ -51,6 +51,8 @@ If you are running in the iOS Simulator, a message in the Xcode console will tel
 
 ## Building on Linux, for Linux, using Jam
 
+See also [[Linux (x86) build and run instructions]] for more up to date build and run instructions.
+
 The following build process has been tested on a virtual machine running a completely fresh install of Ubuntu 16.04.1 Desktop (64-bit) configured with 2 GB of RAM.  You may have trouble building with less RAM.
 
 * Install dependencies
