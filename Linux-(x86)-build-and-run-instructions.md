@@ -5,9 +5,9 @@ NB: see pull request #37 for PulseAudio, unless it has been merged into master a
 1. `gcc` and `g++`
 2. Jam 2.5.
 3. 32-bit development and runtime libraries (`i386` or `i686` architecture, depending on your distribution) for:
-  1. `glibc`
-  2. `libX11`, `libXau`, `libffi`
-  3. If you want sound output, `pulseaudio` and `alsa`.
+    1. `glibc`
+    2. `libX11`, `libXau`, `libffi`
+    3. If you want sound output, `pulseaudio` and `alsa-lib`.
 4. Your legally obtained `717006.rom` file.
 
 # Compiling
