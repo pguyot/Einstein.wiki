@@ -39,3 +39,16 @@ Before you run Einstein for the first time, it is a good idea to setup a directo
 2. `[repo-dir]/_Build_/Jam/build.LINUX/einstein --help` to print command-line help.
 3. Run the emulator as `[repo-dir]/_Build_/Jam/build.LINUX/einstein` and it will open a new window for the Newton screen, and give you an `einstein>` prompt in the terminal.  Type `help` in the terminal to see help.
 4. Run as `[repo-dir]/_Build_/Jam/build.LINUX/einstein --audio=pulseaudio` for sound output, assuming you compiled with PulseAudio.
+
+## Example: Fedora 23 Build Prerequisites
+
+1. `sudo dnf install glibc-devel.i686`
+1. `sudo dnf install libstdc++.i686`
+1. `sudo dnf install libffi-devel.i686`
+1. `sudo dnf install libX11-devel.i686`
+1. `sudo dnf install libXau-devel.i686`
+1. `sudo dnf install alsa-lib-devel.i686`
+1. `sudo dnf install pulseaudio-libs-devel.i686`
+
+The rest of the instructions work as listed above
+
