@@ -86,6 +86,18 @@ The following build process has been tested on a virtual machine running a compl
   * `export LD_LIBRARY_PATH`
   * `./einstein data`
 
+## Building for Android using AndroidStudio 3
+
+You will need AndroidStudio 3 or higher installed on you developer machine. I use a Mac, but Windows and Linux should work just as well. In AndroidStudio, install an Android SDK (Nougat 7.0 or higher) and the corresponding NDK (on the Mac, this is in the AndroidStudio Menu Preferences, in the dialog tree "Appearence & Behaviour >> System Settings >> Android SDK", in the tab "SDK Platforms", "check Android 7.0 (Nougat)", and in the tab "SDK Tools", check "NDK". Click "OK" and let it all install).
+
+Next, clone the Einstein repository using "git" or whatever other tool you like: `git clone https://github.com/pguyot/Einstein.git`
+
+In AndroidStudio, select "File >> Open..." and navigate to the Einstein repository, the "\_Build\_/AndroidStudio". Click "OK" and AndroidStudio will load the entire Einstein project.
+
+Click on "Run", the green triangle in the top right menubar. The "Select Deployment Target" dialog will open. Here, you can either connect to an Android device in Developer mode via USB, or use (or create) an Android Virtual Device for debugging on your host computer. Remember that the virtaul device will also need the Newton ROM and Rex in `/sdcard/Dowload/Einstein`
+
+To generate a Package that others can download to their devices, you need to obtain a Key for signing the APK and then run "Build >> Generate Signed APK..."
+
 ## Legacy builds
 
 [[Legacy Build Instructions]] for currently unmaintained platforms are available.
