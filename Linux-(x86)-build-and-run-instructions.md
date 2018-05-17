@@ -1,5 +1,4 @@
 NB: this is NOT for cross-compilation.
-NB: see pull request #37 for PulseAudio, unless it has been merged into master already.
 
 # Prerequisites
 1. `gcc` and `g++`
