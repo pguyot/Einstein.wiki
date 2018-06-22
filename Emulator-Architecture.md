@@ -36,6 +36,17 @@ In addition to TEmulator's thread, TInterruptManager::Run() executes in its own 
 
 ## TPlatformManager
 
+## TSerialPortManager / TBasicSerialPortManager
+
+The serial port manager provides interfaces for each of the N2 platform's four serial ports:
+
+1. The external serial port, `extr` - connected to the interconnect port's serial pins
+2. The infrared serial port, `infr` - connected to the IrDA transceiver
+3. The built-in serial port, `tblt` 
+4. The modem serial port, `mdem` - connected to a PCMCIA serial/modem card, if inserted
+
+In practice, only `extr` has platform drivers.
+
 ## TNetworkManager
 
 ## TSoundManager
@@ -46,13 +57,20 @@ TNullSoundManager is a direct subclass that provides no sound input/output capab
 
 On OS X and iOS, TSoundManager is subclassed by TBufferedSoundManager which is in turn subclassed by TCoreAudioSoundManager.
 
+On Linux, PulseAudio is used via the TPulseAudioSoundManager subclass of TBufferedSoundManager.
+
 For other platforms, the open source portaudio library is used via the TPortAudioSoundManager subclass of TBufferedSoundManager.
 
 ## TScreenManager
 
-TScreenManager is an abstract base class that handles display screen output and pen/keyboard input in a host-agnostic way.
+TScreenManager is an abstract base class that handles display screen output and pen/keyboard input in a host-agnostic way.  Each target platform has its own subclass for handling this:
 
-For iOS, it is subclassed by TIOSScreenManager.  For OS X, TCocoaScreenManager.
+* `TIOSScreenManager` for iOS
+* `TAndroidScreenManager` for Android
+* `TCocoaScreenManager` for OS X
+* `TX11ScreenManager` for Linux or, theoretically, anything with an X11 server (OS X)
+* `TFLScreenManager` uses the [FLTK GUI toolkit](https://www.fltk.org/), so is used for Linux and Windows.
+* `TSDLScreenManager` also exists.  
 
 TScreenManager supplies basic bitmap blitting functions designed to work in any of the emulated Newton's screen orientations.  It is up to the subclass to display the emulated Newton's bitmap.
 
