@@ -1,6 +1,10 @@
 ## General remarks
 
-Einstein can currently be built for macOS and iOS using Xcode, or for Linux using [Perforce Jam](http://www.perforce.com/jam/jam.html).
+Einstein can currently be built for:
+* macOS and iOS using Xcode
+* Linux using CMake
+* (deprecated) Linux using [Perforce Jam](http://www.perforce.com/jam/jam.html)
+* Android using Android Studio
 
 To run, Einstein requires a specially compiled Newton ROM extension (REx) file, and a Newton ROM dump.
 
@@ -49,9 +53,11 @@ If you are running on an iOS Device, you will need to copy the ROM file to the d
 
 If you are running in the iOS Simulator, a message in the Xcode console will tell you the path you need to copy the ROM file to.
 
-## Building on Linux, for Linux, using Jam
+## Building on Linux, for Linux
 
-See also [[Linux (x86) build and run instructions]] for more up to date build and run instructions.
+See [[Linux (x86) build and run instructions]] for instructions using CMake.
+
+### Building on Linux with Jam (deprecated)
 
 The following build process has been tested on a virtual machine running a completely fresh install of Ubuntu 16.04.1 Desktop (64-bit) configured with 2 GB of RAM.  You may have trouble building with less RAM.
 
