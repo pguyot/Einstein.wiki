@@ -100,7 +100,7 @@ Next, clone the Einstein repository using "git" or whatever other tool you like:
 
 In AndroidStudio, select "File >> Open..." and navigate to the Einstein repository, the "\_Build\_/AndroidStudio". Click "OK" and AndroidStudio will load the entire Einstein project.
 
-Click on "Run", the green triangle in the top right menubar. The "Select Deployment Target" dialog will open. Here, you can either connect to an Android device in Developer mode via USB, or use (or create) an Android Virtual Device for debugging on your host computer. Remember that the virtaul device will also need the Newton ROM and Rex in `/sdcard/Dowload/Einstein`
+Click on "Run", the green triangle in the top right menubar. The "Select Deployment Target" dialog will open. Here, you can either connect to an Android device in Developer mode via USB, or use (or create) an Android Virtual Device for debugging on your host computer. Remember that the virtual device will also need the Newton ROM and Einstein Rex in `/sdcard/Dowload/Einstein`. They are typically named '717006.rom' and 'Einstein.rex'.
 
 To generate a Package that others can download to their devices, you need to obtain a Key for signing the APK and then run "Build >> Generate Signed APK..."
 
