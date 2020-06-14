@@ -91,28 +91,3 @@ Getting this set up to build is a little tricky.  You will want to download and 
     $ make -j4
 
 Then, in the `_Build_/Xcode` folder, locate and run the BuildEinsteinLLVMConfig.sh script.  This will locate your llvm installation and generate a file named EinsteinLLVM.xcconfig, which must be copied into `_Build_/Xcode` before Einstein can be built.  The xcconfig file may get written to the root directory of the filesystem -- I'm not sure why.
-
-### The Retargeting JIT
-
-The third JIT implementation, created by Matthias, consists of ARM instruction to C code translator that is executed within the emulator environment.  The generated C code (which he calls the Simulator, as opposed to emulator) is inserted back into Einstein, and compiles into native code.  At runtime, ROM injections are made to intercept the ARM calls and redirect them to the corresponding native code.
-
-The retargeting JIT is implemented in the EinsteinDev target of the Xcode project in the master (I assume) branch.
-
-### TJITGenericRetarget
-
-TJITGenericRetarget's constructor takes an instance of the emulator's TMemory class and a symbol list.  It is responsible for the actual translation of instructions in emulated memory and outputting files to disk that contain C code.
-
-It is created in TMonitorCore::ExecuteRetargetCommand() when a monitor command such as "rt open /Users/stevenf/Desktop/test" is invoked.  This will create a test.cp and test.h at the given path.
-
-You can then "rt cjit SomeSymbolName" (or an address range), and the C code will appear in the files.  You may have to "rt close" to flush buffers to disk before you see anything in the files.  Examples of these output files are located in Newt/unsorted, and Matthias has already done a couple thousand of them, it appears.
-
-Retargeting patches are created during C++ object initialization by usage of the T_ROM_INJECTION() or T_ROM_SIMULATION3() macro, which creates a TJITGenericROMInjection object (a subclass of TJITGenericROMPatch).
-
-The targeted instruction is replaced with an SWI instruction, with an operand value which (I believe) is simply a counter of patches, used later to identify the patch that should be invoked.
-
-### At runtime
-
-At runtime, TJITGeneric::Run() is looping as usual, but at a retargeted instruction, theJITUnit->fFuncPtr() will transfer control to CallHostInjection() in TJITGeneric_Other.cp when a patch is hit.
-
-CallHostInjection() will then execute the native patch (or "stub") and can behave as either inserted code or overwritten code.  If the stub returns 0L, that indicates the PC changed within the native code,
-otherwise, we simply continue by running the already JIT'ed instruction that was here before we injected code.
