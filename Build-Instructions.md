@@ -16,7 +16,7 @@ For your convenience, a pre-built binary of the Einstein REx is included under t
 
 On macOS and iOS builds, the REx is automatically copied into the Einstein app bundle, you don't need to worry about it.  On Linux builds, the REx file must be copied into Einstein's data directory.  You specify a path to this directory at runtime.
 
-For now, the ROM extension can only be built using Apple Newton C++ Tools and Apple Newton Toolkit, available on [UNNA](http://www.unna.org/) as part of the [NewtonDev environment](http://www.unna.org/view.php?/development/NewtonDev).  The NewtonDev tools require a Mac OS 9 or Mac OS X "Classic" environment.  The source code to the REx is in the "Drivers" directory.
+The source code to the REx is in the "Drivers" directory. Please see [[Building-Rex]] to build it.
 
 ## About the ROM
 
