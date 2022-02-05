@@ -2,11 +2,11 @@ Welcome to the Einstein wiki!
 
 ## Downloads
 
-Our current binary release is 2017.1.0:
+Our current binary release is 2022.5.17:
 
-https://github.com/pguyot/Einstein/releases/tag/2017.1.0
+https://github.com/pguyot/Einstein/releases/tag/v2022.4.17
 
-This release includes binaries for macOS and Ubuntu.
+This release includes binaries for macOS, Windows, and Ubuntu.
 
 iOS is also supported, however you must build the project from source as we cannot distribute Einstein on the App Store.
 
