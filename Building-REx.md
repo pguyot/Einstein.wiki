@@ -3,6 +3,8 @@ The REx or ROM extension is a key part of Einstein emulator. ROM extensions were
 Building Einstein REX originally required Apple's Newton C++ tools, just like original ROM extensions by Apple or third-party manufacturers.
 More recently (in 2020), Einstein REX could be built using more modern toolchains.
 
+The Rex build process has been automated in 2022 using GitHub Workflows. See [rex.yml](https://github.com/pguyot/Einstein/blob/master/.github/workflows/rex.yml) for details.
+
 It requires:
 - gcc cross compilers for arm-none-eabi (arm-none-eabi-gcc, arm-none-eabi-g++) capable of generating armv3 code. [Support was dropped in gcc 9.x](https://gcc.gnu.org/gcc-9/changes.html#arm) and therefore this means gcc 8.4 or older.
 - cross binutils for arm-none-eabi (arm-none-eabi-as, arm-none-eabi-objcopy, arm-none-eabi-ld).
