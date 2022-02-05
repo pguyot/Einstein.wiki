@@ -16,7 +16,8 @@ A Newton ROM file is required to run Einstein.  We cannot distribute the ROM fil
 
 ## Building from source
 
-A good starting point is [[Build Instructions]].
+Building Einstein from source is described In detail in [BUILDING.md](https://github.com/pguyot/Einstein/blob/master/BUILDING.md)
+Additional information can be found in [[Build Instructions]], but much of the document is outdated and only applies to Einstein 2007.
 
 ## Contributing
 
