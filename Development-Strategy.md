@@ -38,7 +38,7 @@ The goal is to create as much native code as possible by auto-generating C++ cod
  - 3.3: remove the remaining MMU emulation
  - 3.4: compile natively and relocatable code and make NewtonOS into a user-space application
 
-## Compatibility and Dirvers
+## Compatibility and Drivers
 
 The goal is to create drivers for many platforms and operating systems.
 
