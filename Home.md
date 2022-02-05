@@ -2,7 +2,7 @@ Welcome to the Einstein wiki!
 
 ## Downloads
 
-Our current binary release is 2022.5.17:
+Our current binary release is 2022.4.17:
 
 https://github.com/pguyot/Einstein/releases/tag/v2022.4.17
 
