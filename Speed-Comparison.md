@@ -17,6 +17,7 @@ Remarks:
 
 <table>
   <tr><td>**OS Platform**</td><td>**CPU Type / Speed**</td><td>**System RAM**</td><td>**Einstein command line**</td><td>**Loop iter. (avg /10)**</td><td>**Your Name**</td><td>**Notes**</td></tr>
+  <tr><td>macOS Monterey</td><td>Apple M1 Max</td><td>64GB</td><td>einstein</td><td>104980</td><td>Matthias Melcher</td><td>2022.4.17, Generic JIT</td></tr>
   <tr><td>OS X Snow Leopard</td><td>2.66GHz Core i7</td><td>8GB</td><td>einstein</td><td>13550</td><td>Matthias Melcher</td><td>2010.1, Generic JIT</td></tr>
   <tr><td>OS X Snow Leopard</td><td>2.33GHz Core 2 Duo</td><td>3GB</td><td>einstein</td><td>9210</td><td>Matthias Melcher</td><td>2010.1, Generic JIT</td></tr>
   <tr><td>Mac OS X 10.4.10</td><td>Core 2 Duo 2.4 GHz</td><td>4 GB</td><td>Einstein.app</td><td>7466</td><td>Steven Frank</td></tr>
