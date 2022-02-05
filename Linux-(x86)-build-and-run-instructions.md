@@ -1,3 +1,5 @@
+Note: Please check [BUILDING.md](https://github.com/pguyot/Einstein/blob/master/BUILDING.md) for the most current build instructions.
+
 NB: this is NOT for cross-compilation.
 
 Einstein currently only runs correctly on 32-bit platforms.  Chances are, if you installed your Linux distribution since 2012 or so, you are running a 64-bit (`x86_64` or `amd64`) native kernel and have mostly 64-bit native libraries and tools installed.  Until Einstein is updated to be 64-bit clean, you will need to install the 32-bit editions of the necessary libraries and tools in order to build Einstein.  This architecture will probably be called `i686`, but it could also be `i586` or "i386", depending on your distribution.
