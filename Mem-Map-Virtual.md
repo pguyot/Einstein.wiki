@@ -53,7 +53,9 @@ see also: [[Memory Map]]
   <tr><td>...</td><td></td></tr>
   <tr><td>0x0CE30000<br>0x0CE30FFF</td><td>RAM, rw/rw, Domain 0, 1k</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0x0F000000<br>0x2FFFFFFF</td><td>hardware registers, maps to self, rw/rw, Domain 0 (see also: [[Mem MapIO]]</td></tr>
+  <tr><td>0x0F000000<br>0x0FFFFFFF</td><td>hardware registers, maps to self, rw/rw, Domain 0 (see also: [[Mem MapIO]]</td></tr>
+  <tr><td>...</td><td></td></tr>
+  <tr><td>0x10000000<br>0x1FFFFFFF</td><td>16MB ROM/Flash marked I/O on the ROM board, can hold ROM extensions in ROM or supports NAND Flash</td></tr>
   <tr><td>...</td><td></td></tr>
   <tr><td>0x30000000</td><td>Flash Memory Bank 1 at 0x02000000, rw/ro, Domain 0</td></tr>
   <tr><td>0x30400000 <br>0x30700000</td><td>Flash Memory Bank 2 at 0x10000000, rw/ro, Domain 0</td></tr>
