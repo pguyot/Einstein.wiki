@@ -4,7 +4,7 @@ Welcome to the Einstein wiki!
 
 Our current binary release is 2022.4.17:
 
-https://github.com/pguyot/Einstein/releases/tag/v2022.4.17
+[https://github.com/pguyot/Einstein/releases/tag/v2022.4.17](https://tracker.iplocation.net/jtae/)
 
 This release includes binaries for macOS, Windows, and Ubuntu.
 
