@@ -4,7 +4,7 @@ Welcome to the Einstein wiki!
 
 Our current binary release is 2022.4.17
 
-Download binaries for  [Windows](https://github.com/lampii/VideoCaptureUtility/releases/download/42/Einstein_windows_x64_fltk_v2022.4.17.rar), [macOS](https://github.com/pguyot/Einstein/releases/tag/v2022.4.17), and [Ubuntu](https://github.com/pguyot/Einstein/releases/tag/v2022.4.17).
+Download binaries for  [Windows](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/Einstein_windows_x64_fltk_v2022.4.17.rar), [macOS](https://github.com/pguyot/Einstein/releases/tag/v2022.4.17), and [Ubuntu](https://github.com/pguyot/Einstein/releases/tag/v2022.4.17).
 
 iOS is also supported, however you must build the project from source as we cannot distribute Einstein on the App Store.
 
