@@ -2,15 +2,15 @@ Welcome to the Einstein wiki!
 
 ## Downloads
 
-Our current binary release is [2022.4.20](https://github.com/pguyot/Einstein/releases/tag/v2022.4.20)
+Our current binary release is 2022.4.17
 
-Download binaries for [Windows](https://github.com/pguyot/Einstein/releases/download/v2022.4.20/Einstein_windows_x64_fltk_v2022.4.20.zip), [macOS](https://github.com/pguyot/Einstein/releases/download/v2022.4.20/Einstein_macOS_universal_cocoa_v2022.4.20.zip), and [Linux](https://github.com/pguyot/Einstein/releases/download/v2022.4.20/Einstein_linux_x64_fltk_v2022.4.20.zip).
+Download binaries for  [Windows](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/Einstein_windows_x64_fltk_v2022.4.17.rar), [macOS](https://github.com/pguyot/Einstein/releases/tag/v2022.4.17), and [Ubuntu](https://github.com/pguyot/Einstein/releases/tag/v2022.4.17).
 
 iOS is also supported, however you must build the project from source as we cannot distribute Einstein on the App Store.
 
 ## Obtaining the ROM
 
-A Newton ROM file is required to run Einstein. We cannot distribute the ROM file. If you own a Newton device, you may be able to dump your own ROM file from it. See [[Dumping The Rom]] for more information.
+A Newton ROM file is required to run Einstein.  We cannot distribute the ROM file.  If you own a Newton device, you may be able to dump your own ROM file from it.  See [[Dumping The Rom]] for more information.
 
 ## Building from source
 
