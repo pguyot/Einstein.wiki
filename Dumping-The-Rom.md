@@ -1,18 +1,18 @@
 ## Dumping a ROM from a Newton device you own.
 
-Two methods are available: via a serial line or via TCP/IP (i.e. via an Ethernet access).
+Two methods are available: via a serial connection or via TCP/IP (i.e. over Ethernet).
 
-### Hammer/Newtsbug (serial line)
+### Hammer/Newtsbug (Serial Connection)
 
-Using a low-level debugger such as Hammer or Newtsbug, you can make a dump of the memory. This is slow and works over the serial line.
+Using a low-level debugger such as Hammer or Newtsbug, you can make a dump of the memory. This is the slower method, since it takes place over a serial connection.
 
 Requirements:
 
-- A computer running a Mac OS version less than OS X, or the Classic environment
+- A computer running Mac OS 9 or earlier (including Classic under Mac OS X)
 - Hammer or Newtsbug (they can be found on UNNA, http://www.unna.org/)
 - A serial connection between your Newton and the Mac:
   – a built-in serial port for computers booting in Mac OS versions less than OS X 
-  – or a USB to Serial port adapter compatible with Classic.
+  – or a USB to serial port adapter compatible with Classic
 
 Steps:
 
