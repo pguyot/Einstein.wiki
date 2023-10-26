@@ -9,7 +9,7 @@ Using a low-level debugger such as Hammer or Newtsbug, you can make a dump of th
 Requirements:
 
 - A computer running Mac OS 9 or earlier (including Classic under Mac OS X)
-- Hammer or Newtsbug (they can be found on UNNA, http://www.unna.org/)
+- Hammer or Newtsbug (Part of the [NewtonDev](http://www.unna.org/view.php?/development/NewtonDev) collection on [UNNA](http://www.unna.org/))
 - A serial connection between your Newton and the Mac:
   – a built-in serial port for computers booting in Mac OS versions less than OS X 
   – or a USB to serial port adapter compatible with Classic
