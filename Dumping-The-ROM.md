@@ -37,7 +37,7 @@ Requirements
 
 Steps:
 
-- Install provided ROM Dumper package on your Newton.
+- Install provided [ROM Dumper](https://github.com/pguyot/Einstein/tree/master/Packages/ROMDumper) package on your Newton.
 - Tap the ROM Dumper icon in the Extras Drawer.
 - Tap start.
 - If your Newton isn’t connected to the Internet yet, choose a connection method. It’s also the time to insert your Ethernet/WiFi card.
