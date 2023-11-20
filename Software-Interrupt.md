@@ -23,7 +23,7 @@ The available interrupts are:
 | major | minor | description |
 | ----- | ----- | ----------- | 
 | 0x00 | | GetPortSWI |
-| 0x01 | | PortSendSWI |
+| 0x01 | | PortSendSWI(ObjectId inPortId, ObjectId inMsgId, ObjectId inMemId, ULong inMsgType, ULong inFlags) |
 | 0x02 | | PortReceiveSWI |
 | 0x03 | | EnterAtomicSWI |
 | 0x04 | | ExitAtomicSWI |
