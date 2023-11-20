@@ -1,5 +1,7 @@
 # PCMCIA Memory Map
 
+102834
+
 see also: [[Memory Map]]
 
 - PCMCIA Port 0 starts at `0x30000000`
@@ -73,12 +75,13 @@ Control Register Map at `+0x0C000000`:
 |           | `0x0020` | `Vcc`, pin 17, Power |
 |           | `0x4000` | Set pull-up Control |
 | `+0x2C00` |          | PCMCIA Power Control |
-|           | `0x0004` | `Vpp1`, pin 18, Programming Power |
+|           | `0x0003` | `Vcc`, ?? 01=5V, 10=12V |
+|           | `0x0004` | `Vpp1`, pin 18, Programming Power, 0=5V, 1=12V |
 |           | `0x1000` | `VS1OUT` |
 |           | `0x2000` | `VS2OUT` |
 |           | `0x4000` | `VS1DIR` |
 |           | `0x8000` | `VS2DIR` |
-| `+0x3000` |          | Memory Speed |
+| `+0x3000` |          | Attribute and Common Memory Speed |
 |           | `0x003F` | Memory Speed (could be a clock count, *2 clock counts) |
 | `+0x3400` |          | unknown (could be attribute access speed) |
 | `+0x3800` |          | I/O Speed |
