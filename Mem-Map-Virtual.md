@@ -10,9 +10,9 @@ The kernel allocates memory according to the `g4MegDomainTable` for 4MB RAM mach
 | `user` | 0x0C600000 | 0x01000000 | 0x00380000 | 0x00200000 | 0x04 | 16MB user heaps |
 | `prot` | 0x0D600000 | 0x00800000 | 0x00100000 | 0x00000000 | 0x07 | 8MB protected packages |
 | `rams` | 0x0DE00000 | 0x00800000 | 0x00000000 | 0xFFFFFFFF | 0x27 | 8MB ram store |
-| `romc` | 0x60000000 | 0x08000000 | 0x00000000 | 0x00000000 | 0x06 | 128MB ROM |
+| `romc` | 0x60000000 | 0x08000000 | 0x00000000 | 0x00000000 | 0x06 | 128MB ROM (map packages from Flash?) |
 | `ccl0` | 0x70000000 | 0x20000000 | 0x00000000 | 0x00000000 | 0x00 | |
-| `csk0` | 0x90000000 | 0x40000000 | 0x00000000 | 0x00000000 | 0x00 | |
+| `csk0` | 0x90000000 | 0x40000000 | 0x00000000 | 0x00000000 | 0x00 | 4 PCMCIA ports |
 | `LicD` | 0xE0000000 | 0x08000000 | 0x00000000 | 0x00000000 | 0x00 | Licensee Domain |
 
 MMU Table Dump:
