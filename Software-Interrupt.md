@@ -22,12 +22,12 @@ The available interrupts are:
 
 | major | minor | description |
 | ----- | ----- | ----------- | 
-| 0x00 | | GetPortSWI |
-| 0x01 | | PortSendSWI(ObjectId inPortId, ObjectId inMsgId, ObjectId inMemId, ULong inMsgType, ULong inFlags) |
-| 0x02 | | PortReceiveSWI |
-| 0x03 | | EnterAtomicSWI |
-| 0x04 | | ExitAtomicSWI |
-| 0x05 | | Generic, can only be called from user mode |
+| 0x00 | | ObjectId GetPortSWI(int what) |
+| 0x01 | | NewtonErr PortSendSWI(ObjectId inPortId, ObjectId inMsgId, ObjectId inMemId, ULong inMsgType, ULong inFlags) |
+| 0x02 | | NewtonErr PortReceiveSWI(ObjectId inId, ObjectId inMsgId, ULong inMsgFilter, ULong inFlags) |
+| 0x03 | | void EnterAtomicSWI() |
+| 0x04 | | void ExitAtomicSWI() |
+| 0x05 | | NewtonErr GenericSWI(minor, ...) |
 | | 0 | TaskSetGlobals |
 | | 1 | TaskGiveObject |
 | | 2 | TaskAcceptObject |
@@ -56,8 +56,8 @@ The available interrupts are:
 | | 25 | n.a. |
 | | 26 | ScheduleTask |
 | | 27 | TaskYield |
-| | 28 | Reboot |
-| | 29 | Restart |
+| | 28 | NewtonErr [Reboot](SWIReboot)(NewtonErr inError, ULong inRebootType, bool inSafe) |
+| | 29 | void Restart() |
 | | 30 | PrimRegisterDelayedFunction |
 | | 31 | PrimRemoveDelayedFunction |
 | | 32 | RememberMappingUsingPAddr |
@@ -109,21 +109,22 @@ The available interrupts are:
 | 0x08 | | FlushMMU |
 | 0x09 | | FlushIDC |
 | 0x0A | | GetCPUVersion |
-| 0x0B | | SemaphoreOpGlue |
+| 0x0B | | SemaphoreOpGlue(ObjectId inGroupId, ObjectId inListId, SemFlags inBlocking, CTask * inTask) |
 | 0x0C | | SetDomainRegister |
 | 0x0D | | SMemSetBufferSWI |
-| 0x0E | | SMemGetSizeSWI |
-| 0x0F | | SMemCopyToSharedSWI |
-| 0x10 | | SMemCopyFromSharedSWI |
+| 0x0E | | SMemGetSizeSWI(ObjectId inId) |
+| 0x0F | | SMemCopyToSharedSWI(ObjectId inId, void * inBuffer, size_t inSize, ULong inOffset, ObjectId inSendersMsgId, ULong inSendersSignature) |
+| 0x10 | | SMemCopyFromSharedSWI(ObjectId inId, void * outBuffer, size_t inSize, ULong inOffset, ObjectId inSendersMsgId, ULong inSendersSignature) |
 | 0x11 | | SMemMsgSetTimerParmsSWI |
 | 0x12 | | SMemMsgSetMsgAvailPortSWI |
 | 0x13 | | SMemMsgGetSenderTaskIdSWI |
 | 0x14 | | SMemMsgSetUserRefConSWI |
 | 0x15 | | SMemMsgGetUserRefConSWI |
-| 0x16 | | SMemMsgCheckForDoneSWI |
+| 0x16 | | SMemMsgCheckForDoneSWI(ObjectId inId, ULong inFlags) |
 | 0x17 | | SMemMsgMsgDoneSWI |
 | 0x18 | | TurnOffCache |
 | 0x19 | | TurnOnCache |
+| 0x1A | | LoLevelCopyDone(NewtonErr inErr, CTask * inTask, VAddr inReturn) |
 | 0x1B | | MonitorDispatchSWI |
 | 0x1C | | MonitorExitSWI |
 | 0x1D | | MonitorThrowSWI |
