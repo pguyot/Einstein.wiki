@@ -73,7 +73,7 @@ Control Register Map at `+0x0C000000`:
 |           | `0x1000` | `RESET`, pin 58, Card Reset |
 | `+0x2800` |          | pullups and power |
 |           | `0x0020` | `Vcc`, pin 17, Power |
-|           | `0x4000` | Set pull-up Control |
+|           | `0x7C00` | Set pull-up Control |
 | `+0x2C00` |          | PCMCIA Power Control |
 |           | `0x0003` | `Vcc`, ?? 01=5V, 10=12V |
 |           | `0x0004` | `Vpp1`, pin 18, Programming Power, 0=5V, 1=12V |
