@@ -124,7 +124,7 @@ The available interrupts are:
 | 0x17 | | NewtonErr SMemMsgMsgDoneSWI(ObjectId id, NewtonErr result, ULong signature) |
 | 0x18 | | TurnOffCache |
 | 0x19 | | TurnOnCache |
-| 0x1A | | LoLevelCopyDone(NewtonErr inErr, CTask * inTask, VAddr inReturn) |
+| 0x1A | | LowLevelCopyDone(NewtonErr inErr, CTask * inTask, VAddr inReturn) |
 | 0x1B | | NewtonErr MonitorDispatchSWI(ObjectId inMonitorId, int inSelector, OpaqueRef inData) |
 | 0x1C | | NewtonErr MonitorExitSWI(int monitorResult, void * continuationPC) |
 | 0x1D | | void MonitorThrowSWI(ExceptionName, void *, ExceptionDestructor) |
