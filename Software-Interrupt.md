@@ -35,49 +35,49 @@ The available interrupts are:
 | | 4 | n.a. |
 | | 5 | TaskResetAccountTime |
 | | 6 | TaskGetNextId |
-| | 7 | ForgetPhysMapping |
-| | 8 | ForgetPermMapping |
-| | 9 | ForgetMapping |
-| | 10 | RememberPhysMapping |
-| | 11 | RememberPermMapping |
-| | 12 | RememberMapping |
-| | 13 | AddPageTable |
-| | 14 | RemovePageTable |
+| | 7 | NewtonErr ForgetPhysMapping(ULong inDomain, VAddr inArg2, ObjectId inPageId) |
+| | 8 | NewtonErr ForgetPermMapping(ULong inDomain, VAddr inVAddr, size_t inSize) |
+| | 9 | NewtonErr ForgetMapping(ULong inDomain, VAddr inVAddr, ObjectId inPageId) |
+| | 10 | NewtonErr RememberPhysMapping(ULong inDomain, VAddr inVAddr, ObjectId inPageId, bool inCacheable) |
+| | 11 | NewtonErr RememberPermMapping(ULong inDomain, VAddr inVAddr, size_t inSize, Perm inPerm) |
+| | 12 | NewtonErr RememberMapping(ULong inDomain, VAddr inVAddr, ULong inPerm, ObjectId inPageId, bool inCacheable) |
+| | 13 | NewtonErr AddPageTable(ULong inArg1, ULong inArg2, ULong inArg3) - returns 0 in r0, that's all |
+| | 14 | NewtonErr RemovePageTable(ULong inArg1, ULong inArg2) - returns -1 in r0, that's all |
 | | 15 | n.a. |
 | | 16 | n.a. |
-| | 17 | PMRelease |
-| | 18 | CopyPhysPgGlue |
-| | 19 | InvalidatePhys |
-| | 20 | PhysSize |
-| | 21 | PhysBase |
-| | 22 | PhysAlign |
-| | 23 | PhysReadOnly |
+| | 17 | PMRelease: NewtonErr ReleasePage(ObjectId inPageId) |
+| | 18 | NewtonErr CopyPhysPgGlue(ObjectId inFromId, ObjectId inToId, ULong inSubPageMask) |
+| | 19 | NewtonErr InvalidatePhys(ObjectId inId) |
+| | 20 | size_t PhysSize(ObjectId inId) |
+| | 21 | PAddr PhysBase(ObjectId inId) |
+| | 22 | ULong PhysAlign(ObjectId inId) |
+| | 23 | bool PhysReadOnly(ObjectId inId) |
 | | 24 | n.a. |
 | | 25 | n.a. |
 | | 26 | ScheduleTask |
 | | 27 | TaskYield |
-| | 28 | NewtonErr [Reboot](SWIReboot)(NewtonErr inError, ULong inRebootType, bool inSafe) |
+| | 28 | NewtonErr Reboot(NewtonErr inError, ULong inRebootType, bool inSafe) |
 | | 29 | void Restart() |
-| | 30 | PrimRegisterDelayedFunction |
-| | 31 | PrimRemoveDelayedFunction |
-| | 32 | RememberMappingUsingPAddr |
-| | 33 | SetDomainRange |
-| | 34 | ClearDomainRange |
-| | 35 | SetEnvironment |
-| | 36 | GetEnvironment |
-| | 37 | AddDomainToEnvironment |
-| | 38 | RemoveDomainFromEnvironment |
-| | 39 | EnvironmentHasDomain |
+| | 30 | NewtonErr PrimRegisterDelayedFunction(ObjectId inMsgId, Timeout inTimeout, void * inData, TimeoutProcPtr inProc) |
+| | 31 | NewtonErr PrimRemoveDelayedFunction(ObjectId inMsgId) |
+| | 32 | RememberMappingUsingPAddr: NewtonErr AddPgPAndPermWithPageTable(PAddr inDescriptors, VAddr inVAddr, ULong inPerm, PAddr inPhysAddr, bool inCacheable) |
+| | 33 | void SetDomainRange(PAddr inVAddr, size_t inSize, ULong inDomain) |
+| | 34 | void ClearDomainRange(PAddr inVAddr, size_t inSize) |
+| | 35 | NewtonErr SetEnvironment(ObjectId inEnvId, ObjectId * outEnvId) |
+| | 36 | NewtonErr GetEnvironment(ObjectId * outEnvId) |
+| | 37 | NewtonErr AddDomainToEnvironment(ObjectId inEnvId, ObjectId inDomId, ULong inFlags) |
+| | 38 | NewtonErr RemoveDomainFromEnvironment(ObjectId inEnvId, ObjectId inDomId) |
+| | 39 | NewtonErr EnvironmentHasDomain(ObjectId inEnvId, ObjectId inDomId, bool * outHasDomain, bool * outIsManager) |
 | | 40 | SemGroupSetRefCon |
 | | 41 | SemGroupGetRefCon |
-| | 42 | VtoP |
-| | 43 | RealTimeClockDispatch |
-| | 44 | MemObjManagerDispatch |
+| | 42 | PAddr VtoP(VAddr inVAddr) |
+| | 43 | RealTimeClockDispatch -> 9 more functions |
+| | 44 | MemObjManagerDispatch -> 8 more functions |
 | | 45 | NetworkPersistentInfo |
 | | 46 | TaskBequeath |
 | | 47 | PrimGetPatchInfo |
 | | 48 | ResetRebootReason |
-| | 49 | RemovePMappings |
+| | 49 | NewtonErr RemovePMappings(PAddr inBase, size_t inSize) |
 | | 50 | ClearFIQ |
 | | 51 | SetTabletCalibration |
 | | 52 | GetTabletCalibration |
@@ -85,13 +85,13 @@ The available interrupts are:
 | | 54 | SDeregisterLoadedCodeWithDebugger |
 | | 55 | SInformDebuggerMemoryReloaded |
 | | 56 | BackupPatch |
-| | 57 | MakePhysInaccessible |
-| | 58 | MakePhysAccessible |
-| | 59 | GetRExConfigEntry |
-| | 60 | ForgetPhysMapping |
-| | 61 | RememberPhysMapping |
-| | 62 | ChangeVirtualMapping |
-| | 63 | ReleasePageTable |
+| | 57 | NewtonErr MakePhysInaccessible(ObjectId inId) |
+| | 58 | NewtonErr MakePhysAccessible(ObjectId inId) |
+| | 59 | VAddr GetRExConfigEntry(ULong inId, ULong inTag, size_t * outSize) |
+| | 60 | NewtonErr ForgetPhysMapping(), see TaskSwitchedGlobals()|
+| | 61 | NewtonErr RememberPhysMapping(), see TaskSwitchedGlobals() |
+| | 62 | NewtonErr ChangeVirtualMapping(), see TaskSwitchedGlobals() |
+| | 63 | NewtonErr ReleasePageTable(VAddr inVAddr) |
 | | 64 | GetRExPtr |
 | | 65 | GetLastRExConfigEntry |
 | | 66 | SRegisterPackageWithDebugger |
@@ -103,7 +103,7 @@ The available interrupts are:
 | | 72 | CleanPageInDCSWIGlue |
 | | 73 | CleanRangeInDCSWIGlue |
 | | 74 | CopyPagesAfterStackCollided |
-| | 75 | GetTaskStackInfo |
+| | 75 | GetTaskStackInfo(const CUTask * inTask, VAddr * outStackTop, VAddr * outStackBase) |
 | 0x06 | | GenerateMessageIRQ |
 | 0x07 | | PurgeMMUTLBEntry |
 | 0x08 | | FlushMMU |
@@ -111,26 +111,26 @@ The available interrupts are:
 | 0x0A | | GetCPUVersion |
 | 0x0B | | SemaphoreOpGlue(ObjectId inGroupId, ObjectId inListId, SemFlags inBlocking, CTask * inTask) |
 | 0x0C | | SetDomainRegister |
-| 0x0D | | SMemSetBufferSWI |
-| 0x0E | | SMemGetSizeSWI(ObjectId inId) |
-| 0x0F | | SMemCopyToSharedSWI(ObjectId inId, void * inBuffer, size_t inSize, ULong inOffset, ObjectId inSendersMsgId, ULong inSendersSignature) |
-| 0x10 | | SMemCopyFromSharedSWI(ObjectId inId, void * outBuffer, size_t inSize, ULong inOffset, ObjectId inSendersMsgId, ULong inSendersSignature) |
-| 0x11 | | SMemMsgSetTimerParmsSWI |
-| 0x12 | | SMemMsgSetMsgAvailPortSWI |
-| 0x13 | | SMemMsgGetSenderTaskIdSWI |
-| 0x14 | | SMemMsgSetUserRefConSWI |
-| 0x15 | | SMemMsgGetUserRefConSWI |
-| 0x16 | | SMemMsgCheckForDoneSWI(ObjectId inId, ULong inFlags) |
-| 0x17 | | SMemMsgMsgDoneSWI |
+| 0x0D | | NewtonErr SMemSetBufferSWI(ObjectId id, void * buffer, size_t size, ULong permissions) |
+| 0x0E | | NewtonErr SMemGetSizeSWI(ObjectId id, size_t * returnSize, void ** returnBuffer, OpaqueRef * refConPtr) |
+| 0x0F | | NewtonErr SMemCopyToSharedSWI(ObjectId inId, void * inBuffer, size_t inSize, ULong inOffset, ObjectId inSendersMsgId, ULong inSendersSignature) |
+| 0x10 | | NewtonErr SMemCopyFromSharedSWI(ObjectId inId, void * outBuffer, size_t inSize, ULong inOffset, ObjectId inSendersMsgId, ULong inSendersSignature) |
+| 0x11 | | NewtonErr SMemMsgSetTimerParmsSWI(ObjectId id, ULong timeout, ULong timeLow, ULong timeHigh) |
+| 0x12 | | NewtonErr SMemMsgSetMsgAvailPortSWI(ObjectId id, ULong availPort) |
+| 0x13 | | NewtonErr SMemMsgGetSenderTaskIdSWI(ObjectId id, ObjectId * senderTaskId) |
+| 0x14 | | NewtonErr SMemMsgSetUserRefConSWI(ObjectId id, OpaqueRef refCon) |
+| 0x15 | | NewtonErr SMemMsgGetUserRefConSWI(ObjectId id, OpaqueRef * refConPtr) |
+| 0x16 | | NewtonErr SMemMsgCheckForDoneSWI(ObjectId id, ULong flags, ObjectId * sentById, ObjectId * replyMemId, ULong * msgType, ULong * signature) |
+| 0x17 | | NewtonErr SMemMsgMsgDoneSWI(ObjectId id, NewtonErr result, ULong signature) |
 | 0x18 | | TurnOffCache |
 | 0x19 | | TurnOnCache |
 | 0x1A | | LoLevelCopyDone(NewtonErr inErr, CTask * inTask, VAddr inReturn) |
-| 0x1B | | MonitorDispatchSWI |
-| 0x1C | | MonitorExitSWI |
-| 0x1D | | MonitorThrowSWI |
+| 0x1B | | NewtonErr MonitorDispatchSWI(ObjectId inMonitorId, int inSelector, OpaqueRef inData) |
+| 0x1C | | NewtonErr MonitorExitSWI(int monitorResult, void * continuationPC) |
+| 0x1D | | void MonitorThrowSWI(ExceptionName, void *, ExceptionDestructor) |
 | 0x1E | | EnterFIQAtomicSWI |
 | 0x1F | | ExitFIQAtomicSWI |
-| 0x20 | | MonitorFlushSWI | 
+| 0x20 | | NewtonErr MonitorFlushSWI(ObjectId inMonitorId) | 
 | 0x21 | | PortResetFilterSWI |
 | 0x22 | | DoSchedulerSWI |
 
