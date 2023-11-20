@@ -7,17 +7,32 @@ PCMCIA Port 1 starts at `0x40000000`
 
 | Offset        | Content |
 | ------------- | ------- |
-| `+0x00000000` | PCMCIA Attributes |
-| `+0x04000000` | PCMCIA I/O Space |
-| `+0x08000000` | PCMCIA Memory Space |
-| `+0x0C000000` | PCMCIA Control |
+| `+0x00000000` | 64MB PCMCIA Attributes |
+| `+0x04000000` | 64MB PCMCIA I/O Space |
+| `+0x08000000` | 64MB PCMCIA Memory Space |
+| `+0x0C000000` | 64MB PCMCIA Control |
 
+Memory and attribute space is 16 bits wide, I/O space is 8 or 16 bits wide, depending on the state of ~IOIS16.
+The controller can simulate 32 bit access.
 
 Control Register Map at `+0x0C000000`:
 
 | Offset | Bits | Content |
 | ------ | ---- | ------- |
-| `+0x0000` | | active interrupts |
+| `+0x0000` | | active interrupts (bit assignent is probably wrong!) |
+|           | `0x0001` | `kSocketBusyIntVector`, Memory card busy interrupt |
+|           | `0x0002` | `kSocketStatusChangedIntVector`, IO card status changed interrupt# |
+|           | `0x0004` | `kSocketCardDetectedIntVector`, Card detected interrupt, called by TPCMCIAController::InsertCard |
+|           | `0x0008` | `kSocketCardLockIntVector`, Card unlock/remove interupt, In fact, we use GPIO |
+|           | `0x0010` | `kSocketCardIREQIntVector`, IO card IREQ interrupt |
+|           | `0x0020` | `kSocketCardInsertIntVector`, Card inserted interrupt#, Unused, Brick only |
+|           | `0x0040` | `kSocketSpeakerIntVector`', Speaker interrupt# |
+|           | `0x0080` | `kSocketDREQIntVector`, DMA REQ interrupt |
+|           | `0x0100` | `kSocketWPIntVector`, WP interrupt |
+|           | `0x0200` | `kSocketReadFailureIntVector`, Read failure interrupt |
+|           | `0x0400` | `kSocketWriteFailureIntVector`, Write failure interrupt |
+|           | `0x0800` | `kSocketWrFIFOEmptyIntVector`, Write FIFO empty interrupt |
+|           | `0x1000` | `kSocketWrFIFOThreshldIntVector`, Write FIFO threshold met (2 or 4 entries interrupt) |
 | `+0x0400` | | Interrupt Control Register, enabled interrupts |
 | `+0x0800` | | ? interrupts |
 | `+0x0C00` | | promote interrupts to FIQ |
@@ -64,10 +79,10 @@ Control Register Map at `+0x0C000000`:
 |           | `0x4000` | `VS1DIR` |
 |           | `0x8000` | `VS2DIR` |
 | `+0x3000` |          | Memory Speed |
-|           | `0x003F` | Memory Speed |
-| `+0x3400` |          | unknown |
+|           | `0x003F` | Memory Speed (could be a clock count, *2 clock counts) |
+| `+0x3400` |          | unknown (could be attribute access speed) |
 | `+0x3800` |          | I/O Speed |
-|           | `0x003F` | I/O Speed |
+|           | `0x003F` | I/O Speed (could be a clock count) |
 | `+0x3C00` |          | unknown |
 | `+0x4000` |          | unknown |
 | `+0x4400` |          | unknown |
