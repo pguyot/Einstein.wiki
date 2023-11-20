@@ -1,7 +1,7 @@
 
 Software Interrupts (SWIs) can be used by the OS to run functions that require supervisor mode. They are called with the ARM command `SWI n` where `n` is the major interrupt ID. Further data may be provided through registers. All SWIs end in the task switcher.
 
-When reaching the SWI, the following resisters are available:
+When reaching the Generic SWI, the following resisters are available:
 
 | Reg | Content |
 | --- | ------- |
