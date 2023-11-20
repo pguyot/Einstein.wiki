@@ -2,6 +2,21 @@
 
 see also: [[Memory Map]]
 
+The kernel allocates memory according to the `g4MegDomainTable` for 4MB RAM machines:
+| tag | address | size | frames | handles | flags | size |
+| --- | ------- | ---- | ------ | ------- | ----- | ---- |
+| `krnl` | 0x0C100000 | 0x00100000 | 0x00000000 | 0x00000000 | 0x00 | 1MB kernel variables & heap |
+| `kstk` | 0x0C200000 | 0x00400000 | 0x00100000 | 0x00000000 | 0x04 | 4MB kernel stacks |
+| `user` | 0x0C600000 | 0x01000000 | 0x00380000 | 0x00200000 | 0x04 | 16MB user heaps |
+| `prot` | 0x0D600000 | 0x00800000 | 0x00100000 | 0x00000000 | 0x07 | 8MB protected packages |
+| `rams` | 0x0DE00000 | 0x00800000 | 0x00000000 | 0xFFFFFFFF | 0x27 | 8MB ram store |
+| `romc` | 0x60000000 | 0x08000000 | 0x00000000 | 0x00000000 | 0x06 | 128MB ROM |
+| `ccl0` | 0x70000000 | 0x20000000 | 0x00000000 | 0x00000000 | 0x00 | |
+| `csk0` | 0x90000000 | 0x40000000 | 0x00000000 | 0x00000000 | 0x00 | |
+| `LicD` | 0xE0000000 | 0x08000000 | 0x00000000 | 0x00000000 | 0x00 | Licensee Domain |
+
+MMU Table Dump:
+
 <table>
   <tr><td>0x00000000</td><td>ROM at 0x00000000, Domain 0 (unless patched!) (see also [[Mem MapROM]] and [[Mem MapROMOS]]</td></tr>
   <tr><td>0x00800000<br>0x00F00000</td><td>ROM Extension at 0x00800000, Domain 0</td></tr>
