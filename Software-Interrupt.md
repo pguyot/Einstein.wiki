@@ -71,8 +71,25 @@ The available interrupts are:
 | | 40 | SemGroupSetRefCon |
 | | 41 | SemGroupGetRefCon |
 | | 42 | PAddr VtoP(VAddr inVAddr) |
-| | 43 | RealTimeClockDispatch -> 9 more functions |
-| | 44 | MemObjManagerDispatch -> 8 more functions |
+| | 43 | RealTimeClockDispatch |
+| | 43.0 | kSetAlarmMessage |
+| | 43.1 | kSetAlarmHandler |
+| | 43.2 | kClearAlarm |
+| | 43.3 | kAlarmStatus |
+| | 43.4 | kCheckInAlarm |
+| | 43.5 | kNewAlarmName |
+| | 43.6 | kCheckOutAlarm |
+| | 43.7 | kAlarmTime |
+| | 43.8 | kSetAlarmTime |
+| | 44 | MemObjManagerDispatch (see: g4MegDomainTable) |
+| | 44.0 | kGetDomainInfoByIndex |
+| | 44.1 | kGetDomainInfoByName |
+| | 44.2 | kGetEnvInfo |
+| | 44.3 | kGetEnvDomainName |
+| | 44.4 | kGetEntryByIndex |
+| | 44.5 | kGetEntryByName |
+| | 44.6 | kSetEntryByIndex |
+| | 44.7 | kSetEntryByName |
 | | 45 | NetworkPersistentInfo |
 | | 46 | TaskBequeath |
 | | 47 | PrimGetPatchInfo |
