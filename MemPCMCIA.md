@@ -2,8 +2,8 @@
 
 see also: [[Memory Map]]
 
-PCMCIA Port 0 starts at `0x30000000`
-PCMCIA Port 1 starts at `0x40000000` 
+- PCMCIA Port 0 starts at `0x30000000`
+- PCMCIA Port 1 starts at `0x40000000` 
 
 | Offset        | Content |
 | ------------- | ------- |
@@ -87,5 +87,5 @@ Control Register Map at `+0x0C000000`:
 | `+0x4000` |          | unknown |
 | `+0x4400` |          | unknown |
 
-see `InterruptObject* gPCMCIA0IntObj; // 0C100E70`
-see `InterruptObject* gPCMCIA1IntObj; // 0C100E74`
+- see `InterruptObject* gPCMCIA0IntObj; // 0C100E70`
+- see `InterruptObject* gPCMCIA1IntObj; // 0C100E74`
