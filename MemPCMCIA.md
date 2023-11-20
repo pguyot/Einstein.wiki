@@ -17,9 +17,58 @@ Control Register Map at `+0x0C000000`:
 
 | Offset | Bits | Content |
 | ------ | ---- | ------- |
-| `+0x0000` | | Register 0000 |
-| `+0x0400` | | Interrupt Control Register |
-| `+0x1C00` | | PCMCIA Pin I/O |
-|           | `0x0001` | BVD1, -STSCHG, -PDIAG |
-|           | `0x0002` | BVD2, -SPKR, -DASP |
-| `+0x4400` | | Register 4400 |
+| `+0x0000` | | active interrupts |
+| `+0x0400` | | Interrupt Control Register, enabled interrupts |
+| `+0x0800` | | ? interrupts |
+| `+0x0C00` | | promote interrupts to FIQ |
+| `+0x1000` | | interrupt on rising edge |
+| `+0x1400` | | interrupt on falling edge |
+| `+0x1800` | | interrupt causes wakeup |
+| `+0x1C00` | | PCMCIA Pin input |
+|           | `0x0001` | `BVD1/~STCH`, pin 63, Battery Voltage / Card Status Changed |
+|           | `0x0002` | `BVD2/~SPKR`, pin 62, Battery Voltage / Speaker Out |
+|           | `0x0004` | `~CD1`, pin 36, Card Detect |
+|           | `0x0008` | `~CD2`, pin 67, Card Detect |
+|           | `0x0010` | `~VS1`, pin 43, Card Voltage Sense 1 |
+|           | `0x0020` | `~VS2`, pin 57, Card Voltage Sense 2 |
+|           | `0x0040` | `~REG`, pin 61, Register Select/IO Enable (1=Access Memory, 0=Access Registers) |
+|           | `0x0080` | `~CE1`, pin 7, Card Enable |
+|           | `0x0100` | `~CE2`, pin 42, Card Enable |
+|           | `0x0200` | `WP/~IOIS16`, pin 33, Write Protect / IO is 16 bit wide |
+|           | `0x0400` | `READY/~IREQ`, pin 16, Ready, Busy / Interrupt Request (1=Card is ready to receive more data) |
+|           | `0x0800` | FIFO Threshold  |
+|           | `0x1000` | FIFO Empty |
+|           | `0x2000` | Write Fail |
+|           | `0x4000` | Read Fail |
+| `+0x2000` |          | bus access control |
+|           | `0x001F` | Read Write Queue Control |
+|           | `0x0020` | Endian Convert |
+|           | `0x0080` | Handshake Ready |
+|           | `0x0100` | Assembly 32 |
+|           | `0x0400` | Swap Size |
+|           | `0x0800` | Dynamic Swap |
+| `+0x2400` |          | pin access and direction |
+|           | `0x0080` | No Byte Access |
+|           | `0x0100` | Select IO |
+|           | `0x0200` | Software Write Protect |
+|           | `0x0400` | Enable Bus |
+|           | `0x0800` | Enable Reset Out |
+|           | `0x1000` | `RESET`, pin 58, Card Reset |
+| `+0x2800` |          | pullups and power |
+|           | `0x0020` | `Vcc`, pin 17, Power |
+|           | `0x4000` | Set pull-up Control |
+| `+0x2C00` |          | PCMCIA Power Control |
+|           | `0x0004` | `Vpp1`, pin 18, Programming Power |
+|           | `0x1000` | `VS1OUT` |
+|           | `0x2000` | `VS2OUT` |
+|           | `0x4000` | `VS1DIR` |
+|           | `0x8000` | `VS2DIR` |
+| `+0x3000` |          | Memory Speed |
+|           | `0x003F` | Memory Speed |
+| `+0x3400` |          | unknown |
+| `+0x3800` |          | I/O Speed |
+|           | `0x003F` | I/O Speed |
+| `+0x3C00` |          | unknown |
+| `+0x4000` |          | unknown |
+| `+0x4400` |          | unknown |
+
