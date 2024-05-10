@@ -16,23 +16,39 @@ The port has 32 pins. Pin 1 is at the to right when looking at the modem (or top
 | Modem Transmit Data | ModemTX | < | 18 | 2 | > | SCCTX0 | serial port 0 transmit data |
 | Modem Receive Data | ModemRX | > | 19 | 3 | > | SCCNotDTR | Ser0 Data Terminal Ready |
 | Modem Ready To Send | ModemNotRTS | < | 20 | 4 | > | SCCNotRTS | Ser0 Ready To Send |
-
+| Modem Clear To Send | ModemNotCTS | > | 21 | 5 | < | SCCNotDCD | Ser0 Data Carrier Detect |
+| Modem Data Terminal Ready | ModemNotDTR | < | 22 | 6 | < | SCCNotCTS | Set0 Clear To Send |
+| Modem Data Carrier Detect | ModeNotDCD | > | 23 | 7 | < | SCCRX0 | Ser0 receive data |
+| Keyboard Serial Transmit | KeyBdTX | < | 24 | 8 | > | gpSerPortSel | switch serial port 1 between interconnect port and internal port |
+| Keyboard Serial Receive | KeyBdRX | > | 25 | 9 | > | PowerEnable | set if running |
+| General Purpose I/O | GPIO | <> | 26 |
 
 ## Signals ##
 
 ### Configuration ###
 - PortSelect : documentation says, when 0V, the interconnect port connects to serial 3 (modem), and when 3.2V, the internal modem may drive the port. This needs to be verified!
+- gpSerPortSel : this is at 3.2V by default. There is a short pulse during boot? (Verify). This seems to go to 0V when Dock is running (verify).
+- PowerEnable : 0V when in sleep state, 3.2V when idle or running
 
 ### Serial Port 0 ###
 
 - SCCTX0 : transmit data from the MP to the modem card
 - SCCNotDTR : set to 0V when the MP is ready to receive data
 - SCCNotRTS : 0V if ready to receive data, 3.2V if other side must suspend sending data
+- SCCNotDCD : card should set this to 0V if it can receive data
+- SCCNotCTS : card should set this to 0V if it can receive data
+- SCCRX0 : MP receives data from the card via this line (8N1 by default)
 
 ### Keyboard (serial port 2) ###
+
+- KeyBdTX : send data from the MP to the card wich may connect to a keyboard. This line sends an ESC byte after the boot sequence at 10kbps. That's all we know so far.
 
 ### Modem Port (serial port 3) ###
 
 - ModemTX : transmit data, 8N1, LSB first. Note that selecting "Modem" in "Dock" alone will assume an external modem connected to the Interconnect Port. To use the internal port, the user must set the mode port in the preferences app.
 - ModemRX : 8N1, receiving means that the MP receives data from the internal modem
-- ModemNotRTS : 0V if ready to receive data, 3.2V if other side must suspend sending data
+- ModemNotRTS : 0V if MP is ready to receive data, 3.2V if other side must suspend sending data
+- ModemNotCTS : modem card should set this to 0V if it can receive data
+- ModemNotDTR : 0V if MP is ready, 3.2V if MP is busy
+- ModeNotDCD : modem card should set this to 0V if it can receive data
+
