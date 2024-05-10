@@ -22,12 +22,12 @@ The port has 32 pins. Pin 1 is at the to right when looking at the modem (or top
 | Keyboard Serial Transmit | KeyBdTX | < | 24 | 8 | > | gpSerPortSel | switch serial port 1 between interconnect port and internal port |
 | Keyboard Serial Receive | KeyBdRX | > | 25 | 9 | > | PowerEnable | set if running |
 | General Purpose I/O | GPIO | <> | 26 | 10 | < | PsAdptIn | Power Adapter Installed |
-| 12V, software controlled | D12DCC | < | 27 | 11 | D5VCC | 5V, software controlled |
+| 12V, software controlled | D12DCC | < | 27 | 11 | > | D5VCC | 5V, software controlled |
 | Sound Input | SoundIn | > | 28 | 12 | > | DVCC | 3.2V permanent |
-| Ground | GND | | 29 | 13 | UnFusedPSVIn| 7.5V |
-| Ground | GND | | 30 | 14 | UnFusedPSVIn| 7.5V |
-| Ground | GND | | 31 | 15 | UnFusedPSVIn| 7.5V |
-| Ground | GND | | 32 | 16 | UnFusedPSVIn| 7.5V |
+| Ground | GND | ⏚ | 29 | 13 | <> | UnFusedPSVIn| 7.5V |
+| Ground | GND | ⏚ | 30 | 14 | <> | UnFusedPSVIn| 7.5V |
+| Ground | GND | ⏚ | 31 | 15 | <> | UnFusedPSVIn| 7.5V |
+| Ground | GND | ⏚ | 32 | 16 | <> | UnFusedPSVIn| 7.5V |
  
 
 ## Signals ##
