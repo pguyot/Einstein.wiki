@@ -14,16 +14,25 @@ The port has 32 pins. Pin 1 is at the to right when looking at the modem (or top
 | -------: | ---: | - | - | - | - | :--- | :------- |
 | Modem Ring Indicator | ModemRI | > | 17 | 1 | > | PortSelect | internal modem card may use modem port |
 | Modem Transmit Data | ModemTX | < | 18 | 2 | > | SCCTX0 | serial port 0 transmit data |
+| Modem Receive Data | ModemRX | > | 19 | 3 | > | SCCNotDTR | Ser0 Data Terminal Ready |
+| Modem Ready To Send | ModemNotRTS | < | 20 | 4 | > | SCCNotRTS | Ser0 Ready To Send |
+
 
 ## Signals ##
 
 ### Configuration ###
-PortSelect : documentation says, when L, the interconnect port connects to serial 3 (modem), and when L, the internal modem may drive the port. This needs to be verified
+- PortSelect : documentation says, when 0V, the interconnect port connects to serial 3 (modem), and when 3.2V, the internal modem may drive the port. This needs to be verified!
 
 ### Serial Port 0 ###
+
+- SCCTX0 : transmit data from the MP to the modem card
+- SCCNotDTR : set to 0V when the MP is ready to receive data
+- SCCNotRTS : 0V if ready to receive data, 3.2V if other side must suspend sending data
 
 ### Keyboard (serial port 2) ###
 
 ### Modem Port (serial port 3) ###
 
-ModemTX : transmit data, 8N1, LSB first. Note that selecting "Modem" in "Dock" alone will assume an external modem connected to the Interconnect Port. To use the internal port, the user must set the mode port in the preferences app.
+- ModemTX : transmit data, 8N1, LSB first. Note that selecting "Modem" in "Dock" alone will assume an external modem connected to the Interconnect Port. To use the internal port, the user must set the mode port in the preferences app.
+- ModemRX : 8N1, receiving means that the MP receives data from the internal modem
+- ModemNotRTS : 0V if ready to receive data, 3.2V if other side must suspend sending data
