@@ -21,14 +21,16 @@ The port has 32 pins. Pin 1 is at the to right when looking at the modem (or top
 | Modem Data Carrier Detect | ModeNotDCD | > | 23 | 7 | < | SCCRX0 | Ser0 receive data |
 | Keyboard Serial Transmit | KeyBdTX | < | 24 | 8 | > | gpSerPortSel | switch serial port 1 between interconnect port and internal port |
 | Keyboard Serial Receive | KeyBdRX | > | 25 | 9 | > | PowerEnable | set if running |
-| General Purpose I/O | GPIO | <> | 26 |
+| General Purpose I/O | GPIO | <> | 26 | 10 | < | PsAdptIn | Power Adapter Installed |
+| 12V, software controlled | D12DCC | < | 27 | 11 | D5VCC | 5V, software controlled |
+| Sound Input | SoundIn | > | 28 | 12 | > | DVCC | 3.2V permanent |
+| Ground | GND | | 29 | 13 | UnFusedPSVIn| 7.5V |
+| Ground | GND | | 30 | 14 | UnFusedPSVIn| 7.5V |
+| Ground | GND | | 31 | 15 | UnFusedPSVIn| 7.5V |
+| Ground | GND | | 32 | 16 | UnFusedPSVIn| 7.5V |
+ 
 
 ## Signals ##
-
-### Configuration ###
-- PortSelect : documentation says, when 0V, the interconnect port connects to serial 3 (modem), and when 3.2V, the internal modem may drive the port. This needs to be verified!
-- gpSerPortSel : this is at 3.2V by default. There is a short pulse during boot? (Verify). This seems to go to 0V when Dock is running (verify).
-- PowerEnable : 0V when in sleep state, 3.2V when idle or running
 
 ### Serial Port 0 ###
 
@@ -51,4 +53,15 @@ The port has 32 pins. Pin 1 is at the to right when looking at the modem (or top
 - ModemNotCTS : modem card should set this to 0V if it can receive data
 - ModemNotDTR : 0V if MP is ready, 3.2V if MP is busy
 - ModeNotDCD : modem card should set this to 0V if it can receive data
+
+### Misc ###
+- PortSelect : documentation says, when 0V, the interconnect port connects to serial 3 (modem), and when 3.2V, the internal modem may drive the port. This needs to be verified!
+- gpSerPortSel : There is a short pulse during boot? (Verify). This seems to go to 3.2V while Dock is using the serial port (verify).
+- PowerEnable : 0V when in sleep state, 3.2V when idle or running
+- PsAdptIn : if the board has a power input that can supply power to the MP or even charge it, this pin needs to be connected through a current limiting resistor to 10mA (how about 1kOhm?).
+- D12DCC : 12V with very little power.
+- D5DCC : software controlled 5V power, on when Dock opens
+- SoundIn : probably 0..1V audio input, meant to play the carrier during modem connect?
+- UnFusedPSVIn : Directly (?) connected to the battery, or 7V from the power supply if no battery is installed
+
 
