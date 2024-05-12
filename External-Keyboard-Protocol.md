@@ -12,7 +12,7 @@ When first connected, the keyboard announces itself to the Newton.
 - D: C+15us TXD->H, RXD->L
 - E: D+120us PortSel0->L
 - F: A+247.23ms Power->H
-- G: A+247.31ms ~DTR sends: 
+- G: A+247.31ms ~DTR sends an MNP encoded block:
 ```
 0x16·0x10·0x02·0x64·0x5F·0x69·0x64·0x00
 0x00·0x00·0x0C·0x6B·0x79·0x62·0x64·0x61
@@ -24,7 +24,7 @@ When first connected, the keyboard announces itself to the Newton.
 - H: G+Data+18ms: SerPortSel->H, Power->L, TDX->L, DTR->L, RTS->H
 - I: H+73ms: Power->H(8us)->L, TXD->H(120u)->L(15u)->H, DTR->H, RTS->L
 - J: I+237ms: Power->H, 
-- K: J+1us: DTR sends:
+- K: J+1us: DTR sends the same block again:
 ```
 0x16·0x10·0x02·0x64·0x5F·0x69·0x64·0x00
 0x00·0x00·0x0C·0x6B·0x79·0x62·0x64·0x61
