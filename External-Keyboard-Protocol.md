@@ -2,6 +2,9 @@ If a keyboard is connected to the external Interconnect Port, a serial connectio
 
 Looking at the data exchange on the internal serial port that is connected to the differential inverter, it seems that the keyboard uses the handshake lines to send keystrokes. 
 
+__Note:__ the connectors were swapped on the digital probe. I am trying to reconstruct the signals. Stay tuned.
+
+
 The keyboard sends on ~DTR at 10kbps, 8N1, LSB first. 
 
 When first connected, the keyboard announces itself to the Newton. 
