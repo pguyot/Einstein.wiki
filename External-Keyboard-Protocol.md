@@ -1,28 +1,17 @@
-If a keyboard is connected to the external Interconnect Port, a serial connection is established in a peculiar way. The original keyboard comes with a DIN port and needs the Interconnect dongle to work with the MP2x00. The dongle forwards serial port 0 RXD, TXD, HandshakeIn, and HandshakeOut. 
 
-__Note:__ in the text below, the connectors were swapped on the digital probe. Stay tuned, I am in the process of fixing this.
-- __text__ >> __actual pin__
-- TXD >> DCD
-- DTR >> RXD
-- RTS >> PortSel
-- DCD >> Power
-- CTS >> TXD
-- RXD >> DTR
-- PortSel >> RTS
-- Power >> DCD
+If a keyboard is connected to the external Interconnect Port, a serial connection is established in a peculiar way. The original keyboard comes with a DIN port and needs the Interconnect dongle to work with the MP2x00. The dongle forwards serial port 0 `RXD+/-`, `TXD+/-`, `HandshakeIn`, and `HandshakeOut`.
 
+The keyboard sends data to the MessagePads `RXD` at 10kbps, 8N1, LSB first.
 
-The keyboard sends on ~DTR at 10kbps, 8N1, LSB first. 
+When first connected, the keyboard announces itself to the Newton.
 
-When first connected, the keyboard announces itself to the Newton. 
-
-- A: RTS->L, DTR->H, TXD->H, Power->H
-- B: A+15us Power->L
-- C: A+120us TXD->L, RXD->H
-- D: C+15us TXD->H, RXD->L
-- E: D+120us PortSel0->L
-- F: A+247.23ms Power->H
-- G: A+247.31ms ~DTR sends an MNP encoded block:
+- A: `PortSel0`->L, `RXD`->H, `CTS`->H, `DCD`->H
+- B: A+15us `DCD`->L
+- C: A+120us `CTS`->L, `DTR`->H
+- D: C+15us `CTS`->H, `DTR`->L
+- E: D+120us `RTS`->L
+- F: A+247.23ms `DCD`->H
+- G: A+247.31ms `RXD` sends an MNP encoded block:
 ```
 0x16·0x10·0x02·0x64·0x5F·0x69·0x64·0x00
 0x00·0x00·0x0C·0x6B·0x79·0x62·0x64·0x61
@@ -31,10 +20,10 @@ When first connected, the keyboard announces itself to the Newton.
 0x03·0xDD·0xE7
 \x16\x10\x02d_id\0\0\0\x0Ckybdappl\0\0\0\x01nofm\0\0\0\0\x10\x03\xDD\xE7
 ```
-- H: G+Data+18ms: SerPortSel->H, Power->L, TDX->L, DTR->L, RTS->H
-- I: H+73ms: Power->H(8us)->L, TXD->H(120u)->L(15u)->H, DTR->H, RTS->L
-- J: I+237ms: Power->H, 
-- K: J+1us: DTR sends the same block again:
+- H: G+Data+18ms: `RTS`->H, `DCD`->L, TDX->L, `RXD`->L, `PortSel0`->H
+- I: H+73ms: `DCD`->H(8us)->L, `CTS`->H(120u)->L(15u)->H, `RXD`->H, `PortSel0`->L
+- J: I+237ms: `DCD`->H,
+- K: J+1us: `RXD` sends the same block again:
 ```
 0x16·0x10·0x02·0x64·0x5F·0x69·0x64·0x00
 0x00·0x00·0x0C·0x6B·0x79·0x62·0x64·0x61
