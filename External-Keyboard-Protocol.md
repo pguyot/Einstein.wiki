@@ -1,8 +1,15 @@
-If a keyboard is connected to the external Interconnect Port, a serial connection is established in a peculiar way. The original keyboard comes with a DIN port and need the Interconnect dongle. The dongle forwards derail port 0 RXD, TXD, HandshakeIn and Handshake out. 
+If a keyboard is connected to the external Interconnect Port, a serial connection is established in a peculiar way. The original keyboard comes with a DIN port and needs the Interconnect dongle to work with the MP2x00. The dongle forwards serial port 0 RXD, TXD, HandshakeIn, and HandshakeOut. 
 
-Looking at the data exchange on the internal serial port that is connected to the differential inverter, it seems that the keyboard uses the handshake lines to send keystrokes. 
-
-__Note:__ the connectors were swapped on the digital probe. I am trying to reconstruct the signals. Stay tuned.
+__Note:__ in the text below, the connectors were swapped on the digital probe. Stay tuned, I am in the process of fixing this.
+- __text__ >> __actual pin__
+- TXD >> DCD
+- DTR >> RXD
+- RTS >> PortSel
+- DCD >> Power
+- CTS >> TXD
+- RXD >> DTR
+- PortSel >> RTS
+- Power >> DCD
 
 
 The keyboard sends on ~DTR at 10kbps, 8N1, LSB first. 
