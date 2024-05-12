@@ -35,6 +35,8 @@ When first connected, the keyboard announces itself to the Newton.
 ```
 - L: K+88ms->L
 
-From now on, the keyboard sends key events:
+From now on, the keyboard sends key events.
 
-Key events are sent as single bytes. H level (5V) corresponds to logic 1, 0V is logic 0. The key code are the same as for Classic Mac keyboards. Bit 7 is set for a key-down event, Bbit 7 is clear for a key-up event.
+Key events are sent as single bytes. H level (5V) corresponds to logic 1, 0V is logic 0. The key code are the same as for Classic Mac keyboards. Bit 7 is set for a key-down event, bit 7 is clear for a key-up event.
+
+Keycodes are for example 'A' = 0x01, 'S' = 0x02, 'D' = 0x03, etc. .
