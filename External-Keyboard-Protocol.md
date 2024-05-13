@@ -20,7 +20,7 @@ When first connected, the keyboard announces itself to the Newton.
 0x03·0xDD·0xE7
 \x16\x10\x02d_id\0\0\0\x0Ckybdappl\0\0\0\x01nofm\0\0\0\0\x10\x03\xDD\xE7
 ```
-- H: G+Data+18ms: `RTS`->H, `DCD`->L, TDX->L, `RXD`->L, `PortSel0`->H
+- H: G+Data+18ms: `RTS`->H, `DCD`->L, `CTS`->L, `RXD`->L(break?), `PortSel0`->H
 - I: H+73ms: `DCD`->H(8us)->L, `CTS`->H(120u)->L(15u)->H, `RXD`->H, `PortSel0`->L
 - J: I+237ms: `DCD`->H,
 - K: J+1us: `RXD` sends the same block again:
