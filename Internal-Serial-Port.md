@@ -19,7 +19,7 @@ The port has 32 pins. Pin 1 is at the to right when looking at the modem (or top
 | Modem Clear To Send | ModemNotCTS | > | 21 | 5 | < | SCCNotDCD | Ser0 Data Carrier Detect |
 | Modem Data Terminal Ready | ModemNotDTR | < | 22 | 6 | < | SCCNotCTS | Set0 Clear To Send |
 | Modem Data Carrier Detect | ModeNotDCD | > | 23 | 7 | < | SCCRX0 | Ser0 receive data |
-| Keyboard Serial Transmit | KeyBdTX | < | 24 | 8 | > | gpSerPortSel | switch serial port 1 between interconnect port and internal port |
+| Keyboard Serial Transmit, internally name `tblt` | KeyBdTX | < | 24 | 8 | > | gpSerPortSel | switch serial port 1 between interconnect port and internal port |
 | Keyboard Serial Receive | KeyBdRX | > | 25 | 9 | > | PowerEnable | set if running |
 | General Purpose I/O | GPIO | <> | 26 | 10 | < | PsAdptIn | Power Adapter Installed |
 | 12V, software controlled | D12DCC | < | 27 | 11 | > | D5VCC | 5V, software controlled |
