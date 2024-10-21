@@ -21,7 +21,7 @@ Control Register Map at `+0x0C000000`:
 
 | Offset | Bits | Content |
 | ------ | ---- | ------- |
-| `+0x0000` | | active interrupts (bit assignent is probably wrong!) |
+| `+0x0000` | | active interrupts (bit assignment is probably wrong!) |
 |           | `0x0001` | `kSocketBusyIntVector`, Memory card busy interrupt |
 |           | `0x0002` | `kSocketStatusChangedIntVector`, IO card status changed interrupt# |
 |           | `0x0004` | `kSocketCardDetectedIntVector`, Card detected interrupt, called by TPCMCIAController::InsertCard |
