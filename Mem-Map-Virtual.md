@@ -58,7 +58,7 @@ MMU Table Dump:
   <tr><td>...</td><td></td></tr>
   <tr><td>0x0C984000<br>0x0C984FFF</td><td>RAM, rw/rw, Domain 0, 2k block</td></tr>
   <tr><td>...</td><td></td></tr>
-  <tr><td>0x0CA6b000<br>0x0CA8FFFF</td><td>RAM, rw/rw, Domain 0</td></tr>
+  <tr><td>0x0CA6b000<br>0x0CA8FFFF</td><td>RAM, rw/rw, Domain 0, OS Screen Memory?</td></tr>
   <tr><td>...</td><td></td></tr>
   <tr><td>0x0CC79000<br>0x0CCEDFFF</td><td>RAM, rw/rw, Domain 0</td></tr>
   <tr><td>...</td><td></td></tr>
