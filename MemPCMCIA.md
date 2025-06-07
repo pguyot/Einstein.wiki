@@ -4,15 +4,19 @@
 
 see also: [[Memory Map]]
 
-- PCMCIA Port 0 starts at `0x30000000`
-- PCMCIA Port 1 starts at `0x40000000` 
+- PCMCIA Port 0, the bottom port on the MP2x00, starts at `0x30000000` in physical memory and `0x9000'00000` in virtual memory
+- PCMCIA Port 1, the top port on the MP2x00, starts at `0x40000000` in physical memory and `0xA000'00000` in virtual memory
+
+It's possible to read the CIS table with the "Hammer" debugging tool. However the Newton quickly removes power from the cards if they are not in use. Best practice has been to open "Extras" to see all Icons, and the immediately press "Stop" in Hammer. Both PCMCIA cards CIS's should now be readable. The CIS is on the lower byte of every 16 bit word in reverse (Intel) order. So a typical first word of the CIS is `0xff03ff01`, translating to `01 03` or `CISTPL_DEVICE`, followed by the Card Information Structure.
+
+PC-Card memory should now be readable at `0x9800'0000` and `0xa800'0000` as 32-bit words in Newton MSB-first byte order. The CIS has a field that describes the size of available memory on the PCMCIA card.
 
 | Offset        | Content |
 | ------------- | ------- |
-| `+0x00000000` | 64MB PCMCIA Attributes |
+| `+0x00000000` | 64MB PCMCIA Attributes (CIS) |
 | `+0x04000000` | 64MB PCMCIA I/O Space |
 | `+0x08000000` | 64MB PCMCIA Memory Space |
-| `+0x0C000000` | 64MB PCMCIA Control |
+| `+0x0C000000` | 64MB PCMCIA Hardware Control Registers |
 
 Memory and attribute space is 16 bits wide, I/O space is 8 or 16 bits wide, depending on the state of ~IOIS16.
 The controller can simulate 32 bit access.
