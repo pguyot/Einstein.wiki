@@ -1,0 +1,1 @@
+A protocol is a C++ class with special behavior, not to confuse with e.g. serial or networking protocols. NewtonOS maintains a registry of protocols which can be instantiated, and many drivers are implemented as protocols. This allows NewtonOS to be extensible at runtime, and this mechanism is widely used by Einstein to adapt to the host OS.
