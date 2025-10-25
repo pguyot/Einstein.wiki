@@ -45,7 +45,7 @@ The serial port manager provides interfaces for each of the N2 platform's four s
 3. The built-in serial port, `tblt` 
 4. The modem serial port, `mdem` - connected to a PCMCIA serial/modem card, if inserted
 
-The platform drivers are implemented via the [[TSerialChip]] [[protocol|NewtonOS protocol]] in the [[TSerialChipEinstein]] class. These drivers are by default not enabled.
+The platform drivers are implemented via the [[TSerialChip]] [[protocol|NewtonOS protocol]] in the [[TSerialChipEinstein]] class. These drivers are by default not enabled, instead the drivers which are acting on the lower level Voyager chip set implementation are active.
 
 ## TNetworkManager
 
