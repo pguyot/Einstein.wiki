@@ -45,7 +45,7 @@ The serial port manager provides interfaces for each of the N2 platform's four s
 3. The built-in serial port, `tblt` 
 4. The modem serial port, `mdem` - connected to a PCMCIA serial/modem card, if inserted
 
-The platform drivers are implemented via the [[TSerialChip]] protocol in the [[TSerialChipEinstein]] class.
+The platform drivers are implemented via the [[TSerialChip]] [[protocol]] in the [[TSerialChipEinstein]] class.
 
 ## TNetworkManager
 
