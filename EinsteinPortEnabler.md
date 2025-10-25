@@ -1,0 +1,1 @@
+EinsteinPortEnabler is a Newton preferences extension which allows enabling of [[platform host OS drivers|Serial Platform Drivers]] for the four NewtonOS serial port locations (internal, external, IrDA, modem).
