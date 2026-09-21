@@ -1,5 +1,5 @@
 
-# Einstein now support ATA PC-Card images #
+# Einstein now supports ATA PC-Card images #
 
 To use those in NewtonOS, you must install Paul Guyot's ATA Driver first: 
 
