@@ -12,3 +12,26 @@ In the Einstein Setting panel are new menus for integrating and creating ATA ima
 The Einstein driver should connect Paul's ATA Software to the image file. You have full read and write access to the card image.
 
 The reverse is true as well. If you mount the ATA image file in Einstein, and write data to it, the image will stay compatible. You can use the same PC Card reader to write the image back to the physical card, and the use the card in your MP2x00.
+
+## Using ATA Card Images ##
+
+### Add a card image ###
+
+- download the ATA Driver from Paul Guyot and install it on your Einstein Newton
+- if you have an existing ATA card image:
+  - take the disk image of your ATA card and store it somewhere where you store other Einstein resources. Make sure the file name end in ".ata"
+  - open Einstein. Go to Settings. In the PC Cards tab, click on [+]
+  - in the [+] pulldown menu, the first entry is "Add existing image...". Choose your ATA image file and it will be added to the list of known cards
+- if you want to create a new ATA image:
+  - open Einstein. Go to Settings. In the PC Cards tab, click on [+]
+  - in the [+] pulldown menu, choose one of the "New ATA Card" menu items. This will open a file chooser dialog. Just save the new image in a convenient location
+- save your settings (bottom right of the Settings dialog window)
+
+### Used a card image ###
+
+- make sure that Paul's ATA driver is installed
+- to insert the image into a running Newton emulation, go to main menu: "Platform" -> "PCCard Slot 0" -> Choose your card from the list
+- a dialog box should pop up that gives you the detail on the card that you inserted
+- you can now use the ATA card image just like on a physical MP2x00 device
+
+
